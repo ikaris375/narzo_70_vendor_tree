@@ -1,14 +1,16 @@
-# Realme Narzo 70 (RMX3869) vendor blobs for LineageOS 23
+# Realme Narzo 70 (RMX3869) stock vendor payload for LineageOS 23
 
-This repository contains stock vendor_dlkm files extracted from the user supplied RMX3869 Android 16 OTA (RMX3869_11.F.66_2660_202611121724, project 23707).
+Vendor-only repository for RMX3869 / Realme project 23707. It packages the stock vendor and vendor_dlkm payloads extracted from the supplied Android 16 OTA RMX3869_11.F.66_2660_202611121724.
 
-## Current contents
+## Contents
 
-- proprietary/vendor_dlkm/lib/modules/*.ko: stock vendor kernel modules.
-- proprietary/vendor_dlkm/etc/: stock vendor_dlkm metadata.
-- proprietary-files.txt: inventory of the extracted module payload.
-- vendor.mk: optional product copy rules for the vendor_dlkm payload.
+- proprietary/vendor/: extracted stock vendor partition (7,445 regular files and 225 symlinks).
+- proprietary/vendor_dlkm/: extracted stock vendor_dlkm payload (273 kernel modules and metadata).
+- proprietary-files.txt: inventory of packaged vendor and vendor_dlkm entries.
+- symlinks.txt: preserved vendor symlink targets.
+- vendor.mk: copy rules for a device tree to inherit.
+- Android.bp: Soong namespace declaration.
 
-## Compatibility
+## Compatibility status
 
-The extracted modules declare stock kernel release 6.6.118-android15-8-o-gc7acaf38481a-4k. They are not compatible with the available common source baseline 6.6.89-g175339dd429e. Do not include them in a boot test until the kernel release and ABI are reconciled. This is a proprietary blob package, not a complete device configuration: a separate device/realme/RMX3869 tree, matching kernel, DTB/DTBO integration, and remaining proprietary blobs are still needed for a complete LineageOS 23 build.
+The blobs come from the matching RMX3869 project 23707 firmware. The stock vendor_dlkm modules declare 6.6.118-android15-8-o-gc7acaf38481a-4k; they cannot be used with the current 6.6.89 baseline kernel. This repository contains vendor payload only. The LOS 23 device configuration belongs in the separate narzo_70_device_tree repository. Kernel/module ABI reconciliation and a full LOS 23 build/test remain outstanding.
