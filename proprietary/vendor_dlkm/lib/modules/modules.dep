@@ -4,10 +4,9 @@
 /vendor/lib/modules/atf_logger.ko:
 /vendor/lib/modules/mtk_gpu_hal.ko:
 /vendor/lib/modules/sensor_devinfo_v2.ko: /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_zram_opt.ko: /vendor/lib/modules/oplus_bsp_hybridswap_zram.ko /vendor/lib/modules/oplus_bsp_schedinfo.ko /vendor/lib/modules/oplus_bsp_zsmalloc.ko
+/vendor/lib/modules/oplus_bsp_zram_opt.ko: /vendor/lib/modules/oplus_bsp_hybridswap_zram.ko /vendor/lib/modules/oplus_bsp_zsmalloc.ko
 /vendor/lib/modules/cam_qos.ko:
 /vendor/lib/modules/mtk-sp-spk-amp.ko: /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_zstdn.ko:
 /system/lib/modules/nhc_ipv6.ko: /system/lib/modules/6lowpan.ko
 /vendor/lib/modules/aw8697.ko:
 /vendor/lib/modules/snd-soc-typec-switch.ko:
@@ -15,27 +14,26 @@
 /system/lib/modules/ppp_deflate.ko: /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
 /vendor/lib/modules/mtk_battery_oc_throttling.ko:
 /vendor/lib/modules/camera_isp.ko: /vendor/lib/modules/archcounter_timesync.ko /vendor/lib/modules/cam_qos.ko
-/vendor/lib/modules/oplus_network_score.ko: /vendor/lib/modules/oplus_network_data_module.ko
+/vendor/lib/modules/oplus_network_score.ko:
 /vendor/lib/modules/oplus_wifi_wsa.ko:
-/vendor/lib/modules/mtk_perf_common.ko: /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk-dvfsrc-helper.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/mtk_perf_common.ko: /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk-dvfsrc-helper.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/nhc_udp.ko: /system/lib/modules/6lowpan.ko
 /vendor/lib/modules/met_scmi_api.ko: /vendor/lib/modules/met.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/pps_core.ko:
 /vendor/lib/modules/Upower.ko: /vendor/lib/modules/mediatek_static_power.ko
 /vendor/lib/modules/mainaf.ko:
-/vendor/lib/modules/mtk_game.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/mtk_game.ko:
 /vendor/lib/modules/mtk-pwm.ko:
 /system/lib/modules/usbserial.ko:
 /system/lib/modules/nhc_hop.ko: /system/lib/modules/6lowpan.ko
-/vendor/lib/modules/fpsgo.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/fpsgo.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_game.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/slhc.ko:
-/system/lib/modules/virtio_pci_legacy_dev.ko:
 /vendor/lib/modules/oplus_secure_common.ko:
 /vendor/lib/modules/snd-soc-mt6877-afe.ko: /vendor/lib/modules/snd-soc-mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-mtk-common.ko /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_dynamic_readahead.ko:
+/vendor/lib/modules/oplus_bsp_dynamic_readahead.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/richtek_spm_cls.ko: /vendor/lib/modules/mtk-sp-spk-amp.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/open-dice.ko:
-/vendor/lib/modules/oplus_network_tuning.ko: /vendor/lib/modules/oplus_network_data_module.ko
+/vendor/lib/modules/oplus_network_tuning.ko:
 /vendor/lib/modules/v4l2-flash-led-class.ko:
 /vendor/lib/modules/mtk_gpufreq_mt6877.ko: /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk_heap_debug.ko: /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/trusted_mem.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
@@ -45,12 +43,13 @@
 /system/lib/modules/cdc_ncm.ko: /system/lib/modules/cdc_ether.ko /system/lib/modules/usbnet.ko /system/lib/modules/mii.ko
 /system/lib/modules/ppp_generic.ko: /system/lib/modules/slhc.ko
 /system/lib/modules/can-bcm.ko: /system/lib/modules/can.ko
+/vendor/lib/modules/mtk_bp_thl.ko:
 /vendor/lib/modules/snd-soc-sipa.ko: /vendor/lib/modules/snd-speaker_manager.ko
-/vendor/lib/modules/mtk_peak_power_budget.ko: /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko
+/vendor/lib/modules/mtk_peak_power_budget.ko: /vendor/lib/modules/mtk_bp_thl.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko
 /vendor/lib/modules/mediatek_static_power.ko:
-/vendor/lib/modules/cpufreq_sugov_ext.ko: /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko
+/vendor/lib/modules/cpufreq_sugov_ext.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko
 /vendor/lib/modules/oplus_bsp_dfr_kmsg_wb.ko: /vendor/lib/modules/oplus_bsp_dfr_phoenix.ko
-/vendor/lib/modules/mtk_cpu_power_throttling.ko: /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko
+/vendor/lib/modules/mtk_cpu_power_throttling.ko: /vendor/lib/modules/mtk_bp_thl.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko
 /vendor/lib/modules/phone_proxhub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/camera_dpe_isp60.ko:
 /vendor/lib/modules/mtk-dvfsrc-helper.ko:
@@ -67,7 +66,6 @@
 /vendor/lib/modules/oplus_bsp_uff_fp_driver.ko:
 /system/lib/modules/rtl8150.ko:
 /system/lib/modules/l2tp_core.ko:
-/vendor/lib/modules/oplus_bsp_zstdn_o.ko:
 /vendor/lib/modules/mtk_gpu_qos.ko: /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/oplus_network_dns_hook.ko:
 /vendor/lib/modules/mtk_tinysys_ipi.ko: /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
@@ -89,14 +87,14 @@
 /vendor/lib/modules/rps_perf.ko:
 /system/lib/modules/nhc_routing.ko: /system/lib/modules/6lowpan.ko
 /vendor/lib/modules/rotation_detecthub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/mtk_core_ctl.ko: /vendor/lib/modules/mtk_cpu_power_throttling.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/mtk_core_ctl.ko: /vendor/lib/modules/mtk_cpu_power_throttling.ko /vendor/lib/modules/mtk_bp_thl.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/mtk_qos.ko: /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/bluetooth.ko: /system/lib/modules/rfkill.ko
 /vendor/lib/modules/reboot-mode.ko:
 /vendor/lib/modules/mtk-pm-domain-disable-unused.ko:
-/vendor/lib/modules/oplus_locking_strategy.ko:
+/vendor/lib/modules/oplus_locking_strategy.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/mtk_perf_ioctl.ko:
-/vendor/lib/modules/oplus_bsp_task_overload.ko:
+/vendor/lib/modules/oplus_bsp_task_overload.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/trusted_mem.ko: /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/mddp.ko: /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk_cm_mgr_mt6877.ko: /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk-dvfsrc-helper.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
@@ -115,7 +113,7 @@
 /vendor/lib/modules/camera_dip_isp6s.ko:
 /system/lib/modules/can-dev.ko:
 /vendor/lib/modules/ccu_isp6s.ko:
-/vendor/lib/modules/oplus_bsp_task_sched.ko:
+/vendor/lib/modules/oplus_bsp_task_sched.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /system/lib/modules/rfkill.ko:
 /vendor/lib/modules/fmradio_drv_connac2x.ko: /vendor/lib/modules/conninfra.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /system/lib/modules/ptp.ko: /system/lib/modules/pps_core.ko
@@ -123,14 +121,13 @@
 /system/lib/modules/8021q.ko:
 /vendor/lib/modules/oplus_bsp_dfr_shutdown_detect.ko:
 /system/lib/modules/ppp_mppe.ko: /system/lib/modules/libarc4.ko /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
-/vendor/lib/modules/mtk_md_power_throttling.ko: /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
+/vendor/lib/modules/mtk_md_power_throttling.ko: /vendor/lib/modules/mtk_bp_thl.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk_sec_heap.ko: /vendor/lib/modules/trusted_mem.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/test-kit.ko:
 /vendor/lib/modules/mtk_cm_mgr.ko: /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/snd-soc-rt5512.ko: /vendor/lib/modules/richtek_spm_cls.ko /vendor/lib/modules/mtk-sp-spk-amp.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/horae_shell_temp.ko:
 /vendor/lib/modules/syscon-reboot-mode.ko: /vendor/lib/modules/reboot-mode.ko
-/vendor/lib/modules/oplus_network_vip_task.ko: /vendor/lib/modules/oplus_network_data_module.ko
 /vendor/lib/modules/powerhal_cpu_ctrl.ko: /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/mtk_irtx_pwm.ko: /vendor/lib/modules/mtk-pwm.ko
 /vendor/lib/modules/gz_main_mod.ko: /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/trusted_mem.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
@@ -144,7 +141,6 @@
 /vendor/lib/modules/snd-soc-sipa-tuning.ko:
 /vendor/lib/modules/widevine_driver.ko: /vendor/lib/modules/mtk_sec_heap.ko /vendor/lib/modules/trusted_mem.ko /vendor/lib/modules/iommu_gz.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/snd-soc-audiodsp-common.ko: /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
-/system/lib/modules/tls.ko:
 /system/lib/modules/nhc_fragment.ko: /system/lib/modules/6lowpan.ko
 /system/lib/modules/6lowpan.ko:
 /system/lib/modules/cdc_eem.ko: /system/lib/modules/usbnet.ko /system/lib/modules/mii.ko
@@ -159,7 +155,7 @@
 /vendor/lib/modules/nanohub.ko: /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/oplus_bsp_sigkill_diagnosis.ko:
 /vendor/lib/modules/oplus_bsp_dfr_pmic_monitor.ko:
-/vendor/lib/modules/scheduler.ko: /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/scheduler.ko: /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/mac802154.ko: /system/lib/modules/ieee802154.ko
 /system/lib/modules/cdc_ether.ko: /system/lib/modules/usbnet.ko /system/lib/modules/mii.ko
 /vendor/lib/modules/fsa4480-i2c.ko:
@@ -175,12 +171,11 @@
 /vendor/lib/modules/gz_ipc_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/oplus_network_data_module.ko:
 /vendor/lib/modules/ua_cpu_ioctl.ko:
-/vendor/lib/modules/oplus_bsp_hybridswap_zram.ko: /vendor/lib/modules/oplus_bsp_schedinfo.ko /vendor/lib/modules/oplus_bsp_zsmalloc.ko
+/vendor/lib/modules/oplus_bsp_hybridswap_zram.ko: /vendor/lib/modules/oplus_bsp_zsmalloc.ko
 /system/lib/modules/vmw_vsock_virtio_transport.ko:
 /vendor/lib/modules/gz_irq_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/mtk_ppm_v3.ko: /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/met_vcore_api.ko: /vendor/lib/modules/met.ko /vendor/lib/modules/mtk-dvfsrc-helper.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_file_read_record.ko:
 /vendor/lib/modules/sg.ko:
 /system/lib/modules/r8153_ecm.ko: /system/lib/modules/r8152.ko /system/lib/modules/cdc_ether.ko /system/lib/modules/usbnet.ko /system/lib/modules/mii.ko
 /system/lib/modules/nhc_dest.ko: /system/lib/modules/6lowpan.ko
@@ -196,19 +191,18 @@
 /vendor/lib/modules/oplus_sys_hans.ko:
 /system/lib/modules/hci_uart.ko: /system/lib/modules/btqca.ko /system/lib/modules/btbcm.ko /system/lib/modules/bluetooth.ko /system/lib/modules/rfkill.ko
 /vendor/lib/modules/gz_trusty_mod.ko:
-/vendor/lib/modules/oplus_binder_strategy.ko:
+/vendor/lib/modules/oplus_binder_strategy.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /system/lib/modules/aqc111.ko: /system/lib/modules/usbnet.ko /system/lib/modules/mii.ko
 /vendor/lib/modules/adsp.ko: /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/kheaders.ko:
 /vendor/lib/modules/oplus_activity_recognitionhub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/usbmon.ko:
 /vendor/lib/modules/fp_displayhub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_freq_tune_policy.ko:
-/vendor/lib/modules/oplus_bsp_schedinfo.ko:
+/vendor/lib/modules/oplus_bsp_schedinfo.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/mtk-dvfsrc-start.ko:
 /vendor/lib/modules/ambiente_proxhub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/bt_drv_6877.ko: /vendor/lib/modules/connfem.ko /vendor/lib/modules/btif_drv.ko /system/lib/modules/bluetooth.ko /system/lib/modules/rfkill.ko /vendor/lib/modules/conninfra.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
-/vendor/lib/modules/leds-mt6360.ko: /vendor/lib/modules/v4l2-flash-led-class.ko /vendor/lib/modules/flashlight.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/hf_manager.ko
+/vendor/lib/modules/leds-mt6360.ko: /vendor/lib/modules/v4l2-flash-led-class.ko /vendor/lib/modules/flashlight.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk-btcvsd.ko:
 /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko: /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /system/lib/modules/pptp.ko: /system/lib/modules/pppox.ko /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
@@ -224,7 +218,7 @@
 /vendor/lib/modules/cmdq-sec-drv.ko: /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
 /vendor/lib/modules/mtk-scp-vow.ko: /vendor/lib/modules/mtk-vow.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/oplus_sensor_event.ko:
-/system/lib/modules/virtio_pci.ko: /system/lib/modules/virtio_pci_legacy_dev.ko /system/lib/modules/virtio_pci_modern_dev.ko
+/system/lib/modules/virtio_pci.ko: /system/lib/modules/virtio_pci_modern_dev.ko
 /vendor/lib/modules/ccci_md_all.ko: /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk-composite.ko:
 /vendor/lib/modules/camera_mfb_isp6s.ko:
@@ -239,40 +233,36 @@
 /vendor/lib/modules/mtk_ioctl_touch_boost.ko:
 /vendor/lib/modules/touch_boost.ko: /vendor/lib/modules/mtk_ioctl_touch_boost.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/usb_boost.ko: /vendor/lib/modules/mtk-dvfsrc-helper.ko
-/vendor/lib/modules/oplus_network_linkpower_module.ko: /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/oplus_network_data_module.ko
-/vendor/lib/modules/oplus_bsp_uxmem_opt.ko:
+/vendor/lib/modules/oplus_network_linkpower_module.ko: /vendor/lib/modules/oplus_network_data_module.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
+/vendor/lib/modules/oplus_bsp_uxmem_opt.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/mali_kbase_mt6877_r49.ko: /vendor/lib/modules/mtk_gpufreq_mt6877.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/oplus_bsp_dfr_ubt.ko:
 /vendor/lib/modules/main3af.ko:
 /vendor/lib/modules/met_mcupm_api.ko: /vendor/lib/modules/met.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/mtk_usb_f_rndis.ko: /vendor/lib/modules/mtk_u_ether.ko /vendor/lib/modules/rps_perf.ko
-/vendor/lib/modules/game.ko: /vendor/lib/modules/mtk_game.ko /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/game.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_game.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/gesture_proxhub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/mtk-dvfsrc-devfreq.ko:
 /system/lib/modules/btbcm.ko: /system/lib/modules/bluetooth.ko /system/lib/modules/rfkill.ko
-/vendor/lib/modules/flashlight.ko: /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/hf_manager.ko
+/vendor/lib/modules/flashlight.ko: /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko
 /vendor/lib/modules/mtk-vcodec-common.ko:
 /vendor/lib/modules/mtk_low_battery_throttling.ko:
 /system/lib/modules/rfcomm.ko: /system/lib/modules/bluetooth.ko /system/lib/modules/rfkill.ko
 /vendor/lib/modules/sensor_cmd.ko: /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/oplus_wificapcenter.ko:
 /vendor/lib/modules/mtk_picachu.ko:
-/vendor/lib/modules/oplus_bsp_smart_freq.ko:
 /system/lib/modules/gzvm.ko:
-/vendor/lib/modules/oplus_network_dns_cache.ko: /vendor/lib/modules/oplus_network_data_module.ko
 /system/lib/modules/ieee802154_6lowpan.ko: /system/lib/modules/ieee802154.ko /system/lib/modules/6lowpan.ko
 /vendor/lib/modules/mtk_mdpm_v1.ko:
 /vendor/lib/modules/snd-soc-mtk-common.ko: /vendor/lib/modules/mtk-scp-ultra.ko /vendor/lib/modules/snd-soc-audiodsp-common.ko /vendor/lib/modules/audio_ipi.ko /vendor/lib/modules/adsp.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/camera_rsc_isp6s.ko:
-/vendor/lib/modules/mtk_fpsgo.ko: /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_bsp_task_cpustats.ko:
+/vendor/lib/modules/mtk_fpsgo.ko: /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_game.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/oplus_bsp_task_cpustats.ko: /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /system/lib/modules/wwan.ko:
 /system/lib/modules/l2tp_ppp.ko: /system/lib/modules/l2tp_core.ko /system/lib/modules/pppox.ko /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
 /vendor/lib/modules/mtk-scp-ultra.ko:
 /vendor/lib/modules/sspm.ko: /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/CPU_DVFS.ko: /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_network_tcpdump_enhance.ko:
-/vendor/lib/modules/oplus_bsp_dfr_kp_freeze_detect.ko:
 /vendor/lib/modules/main2af.ko:
 /system/lib/modules/cdc-acm.ko:
 /vendor/lib/modules/audio_ipi.ko: /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
@@ -286,7 +276,7 @@
 /vendor/lib/modules/nvmem-mt635x-efuse.ko:
 /system/lib/modules/9pnet.ko:
 /vendor/lib/modules/oplus_connectivity_routerboost.ko:
-/vendor/lib/modules/apusys.ko: /vendor/lib/modules/mtk_peak_power_budget.ko /vendor/lib/modules/apu_top.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/apusys.ko: /vendor/lib/modules/mtk_peak_power_budget.ko /vendor/lib/modules/apu_top.ko /vendor/lib/modules/mtk_bp_thl.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/vcan.ko: /system/lib/modules/can-dev.ko
 /system/lib/modules/bsd_comp.ko: /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
 /vendor/lib/modules/mtk_u_ether.ko: /vendor/lib/modules/rps_perf.ko
@@ -294,16 +284,16 @@
 /vendor/lib/modules/mtk-extbuck-debug.ko:
 /vendor/lib/modules/oplus_chg.ko: /vendor/lib/modules/test-kit.ko
 /vendor/lib/modules/mediatek_eem.ko: /vendor/lib/modules/mtk_picachu.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
-/vendor/lib/modules/oplus_patch.ko:
-/vendor/lib/modules/task_turbo.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_smart_freq.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/task_turbo.ko: /vendor/lib/modules/mtk_fpsgo.ko /vendor/lib/modules/ged.ko /vendor/lib/modules/mtk_gpu_qos.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_cm_mgr.ko /vendor/lib/modules/scheduler.ko /vendor/lib/modules/oplus_bsp_task_overload.ko /vendor/lib/modules/cpufreq_bouncing.ko /vendor/lib/modules/powerhal_cpu_ctrl.ko /vendor/lib/modules/mtk_ioctl_powerhal.ko /vendor/lib/modules/mtk_game.ko /vendor/lib/modules/mtk_perf_ioctl.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/cpufreq_sugov_ext.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko /vendor/lib/modules/CPU_DVFS.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/mtk_qos.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /system/lib/modules/can-raw.ko: /system/lib/modules/can.ko
 /vendor/lib/modules/cpufreq_bouncing.ko:
 /vendor/lib/modules/hf_manager.ko:
-/vendor/lib/modules/thermal_monitor.ko: /vendor/lib/modules/apu_top.ko /vendor/lib/modules/mtk_gpufreq_mt6877.ko /vendor/lib/modules/oplus_chg.ko /vendor/lib/modules/test-kit.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/thermal_monitor.ko: /vendor/lib/modules/apu_top.ko /vendor/lib/modules/oplus_chg.ko /vendor/lib/modules/test-kit.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/lay_detecthub.ko: /vendor/lib/modules/sensor_cmd.ko /vendor/lib/modules/nanohub.ko /vendor/lib/modules/virtual_sensor.ko /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko /vendor/lib/modules/hf_manager.ko /vendor/lib/modules/scp.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/adsp-v0.ko: /vendor/lib/modules/adsp.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/mt6877_dcm.ko: /vendor/lib/modules/mtk_dcm.ko
 /system/lib/modules/pppox.ko: /system/lib/modules/ppp_generic.ko /system/lib/modules/slhc.ko
+/vendor/lib/modules/oplus_bsp_sched_assist.ko:
 /vendor/lib/modules/oplus_bsp_synaptics_tcm2.ko:
 /vendor/lib/modules/virtual_sensor.ko: /vendor/lib/modules/oplus_sensor_attr.ko /vendor/lib/modules/oplus_sensor_event.ko
 /vendor/lib/modules/cmdq-test.ko: /vendor/lib/modules/cmdq-sec-drv.ko /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
@@ -323,7 +313,7 @@
 /system/lib/modules/btsdio.ko: /system/lib/modules/bluetooth.ko /system/lib/modules/rfkill.ko
 /vendor/lib/modules/gz_log_mod.ko: /vendor/lib/modules/gz_trusty_mod.ko
 /system/lib/modules/diag.ko: /system/lib/modules/tipc.ko
-/vendor/lib/modules/oplus_lock_torture.ko: /vendor/lib/modules/oplus_locking_strategy.ko
+/vendor/lib/modules/oplus_lock_torture.ko: /vendor/lib/modules/oplus_locking_strategy.ko /vendor/lib/modules/oplus_bsp_sched_assist.ko
 /vendor/lib/modules/load_track.ko:
 /system/lib/modules/virtio_balloon.ko:
 /system/lib/modules/virtio_pci_modern_dev.ko:
@@ -338,7 +328,7 @@
 /vendor/lib/modules/iommu_gz.ko: /vendor/lib/modules/gz_tz_system.ko /vendor/lib/modules/gz_ipc_mod.ko /vendor/lib/modules/gz_trusty_mod.ko
 /system/lib/modules/slcan.ko: /system/lib/modules/can-dev.ko
 /system/lib/modules/mii.ko:
-/vendor/lib/modules/mtk_eem.ko: /vendor/lib/modules/thermal_monitor.ko /vendor/lib/modules/apu_top.ko /vendor/lib/modules/mtk_gpufreq_mt6877.ko /vendor/lib/modules/oplus_chg.ko /vendor/lib/modules/test-kit.ko /vendor/lib/modules/ccci_md_all.ko /vendor/lib/modules/ccci_auxadc.ko /vendor/lib/modules/ccci_util_lib.ko /vendor/lib/modules/ccmni.ko /vendor/lib/modules/rps_perf.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
+/vendor/lib/modules/mtk_eem.ko: /vendor/lib/modules/thermal_monitor.ko /vendor/lib/modules/apu_top.ko /vendor/lib/modules/mtk_gpufreq_mt6877.ko /vendor/lib/modules/oplus_chg.ko /vendor/lib/modules/test-kit.ko /vendor/lib/modules/connadp.ko /vendor/lib/modules/mtk_gpufreq_wrapper_legacy.ko /vendor/lib/modules/mtk_gpu_hal.ko /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_ppm_v3.ko /vendor/lib/modules/Upower.ko /vendor/lib/modules/mediatek_static_power.ko /vendor/lib/modules/mtk_low_battery_throttling.ko /vendor/lib/modules/mtk_battery_oc_throttling.ko /vendor/lib/modules/mtk_pbm.ko /vendor/lib/modules/mtk_mdpm_v1.ko /vendor/lib/modules/mtk_dynamic_loading_throttling.ko /vendor/lib/modules/sspm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko
 /vendor/lib/modules/haptic.ko: /vendor/lib/modules/haptic_feedback.ko
 /vendor/lib/modules/mt63xx-debug.ko:
 /vendor/lib/modules/fhctl.ko: /vendor/lib/modules/mcupm.ko /vendor/lib/modules/mtk_tinysys_ipi.ko /vendor/lib/modules/mtk_rpmsg_mbox.ko /vendor/lib/modules/mtk-mbox.ko

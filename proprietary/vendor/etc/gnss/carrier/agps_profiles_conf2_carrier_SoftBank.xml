@@ -39,15 +39,12 @@
     msa_enable="false"
     dedicated_apn_enable="true"
     preferred_2g3g_cell_age="0"
-    up_rrlp_in_4g_disable="true"
+    lpp_enable="false"
     allow_ni_for_gps_off="true"
     up_lppe_enable="false"
     esupl_apn_mode="3"
     ip_version_prefer="1"
     privacy_override_mode="4"
-    tc10_ignore_ni_reject="true"
-    ut_connection="20"
-    ignore_no_fqdn_ni="true"
   />
 
 </mtk_agps_profiles>

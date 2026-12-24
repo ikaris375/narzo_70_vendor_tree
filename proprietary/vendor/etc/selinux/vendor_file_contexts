@@ -1,11 +1,8 @@
 (/vendor)?/custom(/.*)? u:object_r:custom_file:s0
 /(vendor|odm)/bin/hw/ufcsd u:object_r:wlchg_exec:s0
-/(vendor|odm)/bin/hw/gauged u:object_r:wlchg_exec:s0
 /(vendor|odm)/bin/hw/wlchgd u:object_r:wlchg_exec:s0
 /(vendor|odm)/bin/hw/wlschgd u:object_r:wlchg_exec:s0
 /(vendor|odm)/bin/occe_create                                              u:object_r:occe_create_exec:s0
-/(vendor|odm)/lib(64)?/libz\.so                                              u:object_r:same_process_hal_file:s0
-/(vendor|odm)/bin/mosey_server    u:object_r:mosey_server_exec:s0
 /(vendor|system/vendor)/bin/frs                                                    u:object_r:thermal_core_exec:s0
 /(vendor|system/vendor)/bin/gbe       u:object_r:gbe_native_exec:s0
 /(vendor|odm)/lib(64)?/cache\.so                                             u:object_r:same_process_hal_file:s0
@@ -24,8 +21,6 @@
 /(vendor|system/vendor)/bin/fpsgo     u:object_r:fpsgo_native_exec:s0
 /(vendor|system/vendor)/bin/atcid        u:object_r:atcid_exec:s0
 /(vendor|system/vendor)/bin/metad    u:object_r:metad_exec:s0
-/(vendor|odm)/lib(64)?/libalog\.so                                           u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libjpeg\.so                                           u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libfuai\.so                                           u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libyuv2\.so                                           u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libODNN\.so                                                                 u:object_r:same_process_hal_file:s0
@@ -47,8 +42,6 @@
 /(vendor|odm)/lib(64)?/libalhDZ\.so                                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libDeVIS\.so                                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libtrace\.so                                          u:object_r:same_process_hal_file:s0
-/(odm|vendor/odm)/bin/a2lrootfs\.sh   u:object_r:oslg_exec:s0
-/(odm|vendor/odm)/etc/assets(/.*)?    u:object_r:vendor_file:s0
 /(vendor|system/vendor)/bin/hw/rild                                           u:object_r:rild_exec:s0
 /(vendor|system/vendor)/bin/bt_dump                                                u:object_r:bt_dump_exec:s0
 /(vendor|system/vendor)/bin/mmc_ffu                                                u:object_r:mmc_ffu_exec:s0
@@ -62,7 +55,6 @@
 /(vendor|odm)/lib(64)?/libapspng\.so                                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libapsyuv\.so                                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmpbase\.so                                         u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libhcsfwk\.so                                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libstdc\+\+\.so                                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libbinder\.so                                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/oplusmediaswcodec     u:object_r:mediacodec_exec:s0
@@ -85,8 +77,6 @@
 /(vendor|odm)/lib(64)?/libmegface\.so                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libbsproxy\.so                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libEISLive\.so                                        u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libsprddpf\.so                                                               u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libaiboost\.so                                                     u:object_r:same_process_hal_file:s0
 /(vendor|system/vendor)/bin/exp_lock u:object_r:exp_lock_exec:s0
 /(vendor|odm)/lib(64)?/sr_models\.bin                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libcdsprpc\.so                                        u:object_r:same_process_hal_file:s0
@@ -97,7 +87,6 @@
 /(vendor|odm)/lib(64)?/libFDClite\.so                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libapu_mdw\.so                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libion_mtk\.so                                        u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libdeglare\.so                                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarc\.ion\.so                                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/hw/vendor_transfer u:object_r:oplus_hal_transfer_default_exec:s0
 /(vendor|odm)/bin/hw/dvs-hal-service  u:object_r:hal_dvs_default_exec:s0
@@ -110,7 +99,6 @@
 /(vendor|system/vendor)/bin/wo_charon                                                   u:object_r:wo_charon_exec:s0
 /(vendor|system/vendor)/bin/wo_stroke                                                   u:object_r:wo_stroke_exec:s0
 /(vendor|system/vendor)/bin/netdagent u:object_r:netdagent_exec:s0
-/(vendor|odm)/lib(64)?/libhcsutils\.so                                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/lib_rectify\.so                                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libBokehPre\.so                                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libYTCommon\.so                                       u:object_r:same_process_hal_file:s0
@@ -131,8 +119,6 @@
 /(vendor|system/vendor)/bin/mtk_thinmd      u:object_r:mtk_thinmd_exec:s0
 /(vendor|system/vendor)/bin/pwrctl_cmd      u:object_r:pwrctl_cmd_exec:s0
 /(vendor|system/vendor)/bin/aee_aedv64       u:object_r:aee_aedv_exec:s0
-/(vendor|odm)/lib(64)?/libvega_face\.so                                      u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libapsdngsdk\.so                                      u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libVDUpScale\.so                                      u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libWaterMark\.so                                      u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libhybridraw\.so                                                            u:object_r:same_process_hal_file:s0
@@ -158,7 +144,6 @@
 /(vendor|odm)/lib(64)?/siq_ocl_cache\.so                                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/superiq_model\.so                                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libstblur_api\.so                                     u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libdpfadapter\.so                                                            u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/hw/camerasloganserver                                   u:object_r:hal_opluscameraslogan_exec:s0
 /(vendor|odm)/lib(64)?/libqdMetaData\.so                                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarc.fusion\.so                                     u:object_r:same_process_hal_file:s0
@@ -182,8 +167,6 @@
 /(vendor|system/vendor)/bin/wmt_launcher                                           u:object_r:mtk_wmt_launcher_exec:s0
 /(vendor|system/vendor)/bin/volte_rcs_ua                                          u:object_r:volte_rcs_ua_exec:s0
 /(vendor|system/vendor)/bin/atci_service u:object_r:atci_service_exec:s0
-/(vendor|odm)/lib(64)?/libvega_common\.so                                    u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libalogencrypt\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libAlgoProcess\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libapsultrahdr\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_tfm\.so                                    u:object_r:same_process_hal_file:s0
@@ -191,7 +174,6 @@
 /(vendor|odm)/lib(64)?/libNamaWrapper\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libfuai_vendor\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libsharebuffer\.so                                                          u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libaiboost_llm\.so                                                 u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/sr_ref_models\.bin                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libSuperSensor\.so                                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_frc\.so                                    u:object_r:same_process_hal_file:s0
@@ -231,7 +213,6 @@
 /(vendor|system/vendor)/bin/bp_kmsetkey_ca u:object_r:bp_kmsetkey_ca_exec:s0
 /(vendor|system/vendor)/bin/istorageproxyd                                                u:object_r:tee_exec:s0
 /(vendor|system/vendor)/bin/mcDriverDaemon                         u:object_r:mobicore_exec:s0
-/(vendor|odm)/lib(64)?/libdngsdkwrapper\.so                                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libgnustl_shared\.so                                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libFaceBeautyCap\.so                                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libstface_fd_api\.so                                  u:object_r:same_process_hal_file:s0
@@ -290,7 +271,6 @@
 /(vendor|system/vendor)/bin/fuelgauged_nvram                                       u:object_r:fuelgauged_nvram_exec:s0
 /(vendor|system/vendor)/bin/thermalloadalgod                                       u:object_r:thermalloadalgod_exec:s0
 /(vendor|system/vendor)/bin/conninfra_loader u:object_r:conninfra_loader_exec:s0
-/(vendor|system/vendor)/bin/uart_launcher_ce u:object_r:uart_launcher_ce_exec:s0
 /(vendor|system/vendor)/bin/biosensord_nvram                                                u:object_r:biosensord_nvram_exec:s0
 /(vendor|system/vendor)/bin/hw/mtkfusionrild                                                u:object_r:rild_exec:s0
 /(vendor|system/vendor)/app/mcRegistry(/.*)?                       u:object_r:mobicore_vendor_file:s0
@@ -298,8 +278,6 @@
 /(vendor|odm)/lib(64)?/libAncHumBokehPost\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libCNamaSDK_vendor\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libosensehalclient\.so                                u:object_r:same_process_hal_file:s0
-/(vendor|odm)/bin/oplus_sensor_logger_daemon    u:object_r:oplus_sensor_logger_daemon_exec:s0
-/(vendor|odm)/bin/oplus_kohashprocess_vendor        u:object_r:oplus_kohashprocess_vendor_exec:s0
 /(vendor|system/vendor)/bin/oplusalgo_daemon     u:object_r:oplusalgo_daemon_exec:s0
 /(vendor|odm)/lib(64)?/libhybridraw_datas\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmtkisp_metadata\.so                                u:object_r:same_process_hal_file:s0
@@ -317,7 +295,6 @@
 /(vendor|odm)/lib(64)?/libflatbuffers-cpp\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmvpu_engine_pub\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_ai_moon\.so                                u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/aiframe/libmtk_llm\.so                                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libOppoCentorStage\.so                       u:object_r:same_process_hal_file:s0
 /(vendor|system/vendor)/bin/hw/wpa_supplicant                                 u:object_r:hal_wifi_supplicant_default_exec:s0
 /(vendor|system/vendor)/bin/vndservicemanager                                 u:object_r:vndservicemanager_exec:s0
@@ -327,10 +304,8 @@
 /(vendor|system/vendor)/bin/hw/vtservice_hidl                                     u:object_r:vtservice_hidl_exec:s0
 /(vendor|system/vendor)/bin/hw/vtservice_aidl                                     u:object_r:mtk_hal_videotelephony_exec:s0
 /(vendor|system/vendor)/bin/bp_id_attestation u:object_r:bp_id_attestation_exec:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamSegment\.so                               u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libVDBlurlessAPI_v2\.so                               u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libSuperTextWrapper\.so                               u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libDocRectification\.so                               u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libOPLUS_SCPortrait\.so                               u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmidasserviceintf\.so                               u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/liboplus-uah-client\.so                               u:object_r:same_process_hal_file:s0
@@ -420,8 +395,6 @@
 /(vendor|odm)/lib(64)?/libarcsoft_aicolor_video\.so                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libPerfectlyClearCruxOpt\.so                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/liboplusblur_capture_api\.so                          u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/mt6991/libneuron_runtime\.so                          u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/mt6899/libneuron_runtime\.so                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmvpu_clc_mvpu_utility\.so                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_turbo_hdr_raw\.so                          u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_turbo_hdr_grf\.so                          u:object_r:same_process_hal_file:s0
@@ -433,12 +406,10 @@
 /(vendor|system/vendor)/etc/rsc/[^/]+/overlay(/.*)?   u:object_r:vendor_overlay_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_hdr_couple_api\.so                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libOPAlgoCamFaceBeautyCap\.so                         u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libarcsoft_tf_DetailMagic\.so                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libhybridraw_tuningparams\.so                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/lib_oplus_eye_enhance_cap\.so                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/lib_oplus_eye_enhance_pre\.so                         u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/mt6985/libnir_neon_driver\.so                         u:object_r:same_process_hal_file:s0
-/(vendor|odm)/bin/init.oplus.bsp_ddr_vcorefs_mtk.sh   u:object_r:bsp_ddr_vcorefs_exec:s0
 /(vendor|system/vendor)/bin/hw/wpa_supplicant_macsec                          u:object_r:wpa_supplicant_macsec_exec:s0
 /(vendor|system/vendor)/lib(64)?/libhidltransport.so u:object_r:same_process_hal_file:s0
 /(vendor|system/vendor)/etc/rsc/[^/]+/priv-app(/.*)?  u:object_r:vendor_app_file:s0
@@ -446,8 +417,6 @@
 /(vendor|odm)/lib(64)?/libarcsoft_super_night_raw\.so                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libVDDualCameraBlurlessAPI\.so                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libAncHumanSegFigureFusion\.so                        u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libcreatebinForFaceretouch\.so                      u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libcreatebinForBaseretouch\.so                      u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libOPAlgoCamSinglePortrait\.so                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libaiboost_neuron_delegate\.so                        u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmvpu_cic_ci_compiler_25\.so                        u:object_r:same_process_hal_file:s0
@@ -467,7 +436,6 @@
 /(vendor|system/vendor)/etc/rsc/[^/]+/framework(/.*)? u:object_r:vendor_framework_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_hdrplus_hvx_stub\.so                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libOPAlgoCamGroupClassifier\.so                                             u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/aiframe/libtransformer_lite\.so                                    u:object_r:same_process_hal_file:s0
 /(odm|vendor)/bin/hw/android\.hardware\.nfc-service\.nxp                       u:object_r:hal_nfc_default_exec:s0
 /(vendor|odm)/lib(64)?/libportrait_repair_ppl3_ocl\.so                       u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libFaceDistortionCorrection\.so                       u:object_r:same_process_hal_file:s0
@@ -478,7 +446,6 @@
 /(vendor|odm)/bin/hw/vendor\.dolby\.media\.c2@1\.0-service            u:object_r:mediacodec_exec:s0
 /(vendor|system/vendor)/bin/hw/tsa_hdcp_service-service u:object_r:tsa_hal_hdcp_exec:s0
 /(vendor|odm)/lib(64)?/android.system.suspend-V1-ndk\.so                     u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamHDRTransformQuick\.so                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_high_dynamic_range\.so                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_lensstaindetection\.so                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libai_perception_scene_detect\.so                                           u:object_r:same_process_hal_file:s0
@@ -494,30 +461,24 @@
 /(vendor|odm)/lib(64)?/libmvpu_clc_14_cl_compiler_25\.so                     u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/mt6877/libneuron_platform\.vpu\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/mt6877/libneuron_adapter_mgvi\.so            u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamHDRTransformCamera\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libfusioninterpolation\.arcsoft\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_dualcam_bokeh_image\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/vendor\.oplus\.hardware\.orms@1\.0\.so                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libop-ai-beauty-body-detection\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libop-ai-beauty-faceretouch-cn\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libop-ai-beauty-faceretouch-in\.so                    u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libarcsoft_tf_super_resolution\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/hw/vendor\.oplus\.virtualcamera\.provider    u:object_r:hal_virtualcamera_aidl_default_exec:s0
 /(vendor|odm)/lib(64)?/libarcsoft_preview_antibanding\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_super_night_raw_mtk\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libmvpu_clc_14_mvpu_utility_25\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_super_night_raw_bin\.so                    u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_turbo_hdr_raw_front\.so                    u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamCaptureDualPortrait\.so                   u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamPreviewDualPortrait\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libtriplecam_image_optical_zoom\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_dualcam_refocus_left\.so                   u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libarcsoft_tfe_super_resolution\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/hw/vendor\.dolby_sp\.media\.c2@1\.0-service            u:object_r:mediacodec_exec:s0
 /(vendor|odm)/lib(64)?/libarcsoft_relighting_pro_image\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libSuperSensorProcessorCWrapper\.so                   u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_turbo_fusion_raw_grf\.so                   u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/libOPAlgoCamPortraitHDRTransform\.so                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_distortion_correction\.so                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_dualcam_bokeh_preview\.so                  u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_dualcam_refocus_right\.so                  u:object_r:same_process_hal_file:s0
@@ -559,7 +520,6 @@
 /(vendor|odm)/lib(64)?/libarcsoft_singlecam_aicolor_image\.so                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_singlecam_aicolor_video\.so                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libarcsoft_dualcam_wt_verification\.so                u:object_r:same_process_hal_file:s0
-/(vendor|odm)/lib(64)?/aiframe/libaiboost_neuron_delegate\.so                u:object_r:same_process_hal_file:s0
 /(vendor|odm)/bin/hw/vendor\.oplus\.hardware\.touch@1\.0-service u:object_r:hal_oplus_touch_default_exec:s0
 /(vendor|odm)/bin/hw/vendor\.oplus\.hardware\.midas@1\.0-service u:object_r:oplus_hal_midasfeature_exec:s0
 /(vendor|system/vendor)/bin/hw/mt[0-9]+[a-z]*/camerahalserver                               u:object_r:mtk_hal_camera_exec:s0
@@ -594,7 +554,6 @@
 /(odm|vendor)/bin/hw/android\.hardware\.secure_element-service\.nxp u:object_r:hal_secure_element_default_exec:s0
 /(vendor|odm)/lib(64)?/libs5kgw1_triplecam_image_optical_zoom\.so            u:object_r:same_process_hal_file:s0
 /(vendor|odm)/lib(64)?/libimx586_triplecam_image_optical_zoom\.so            u:object_r:same_process_hal_file:s0
-/(vendor|odm)/bin/hw/vendor-oplus-hardware-touch-V2-hbp5-service u:object_r:hal_oplus_touch_aidl_default_exec:s0
 /(vendor|odm)/bin/hw/vendor.oplus.hardware.engcamera@1.0-service u:object_r:engcamera_hidl_exec:s0
 /(vendor|odm)/bin/hw/vendor.oplus.hardware.slchalservice-service  u:object_r:hal_slc_default_exec:s0
 /(system_ext|system/system_ext)/bin/oplus_abnormal_reboot_record  u:object_r:oplus_last_boot_reasons_exec:s0
@@ -624,7 +583,6 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lowpan@1\.0-service         u:object_r:hal_lowpan_default_exec:s0
 /(vendor|system/vendor)/lib(64)?/android\.hardware\.common-V2-ndk\.so u:object_r:same_process_hal_file:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.nfc@1\.2-service-st                 u:object_r:hal_nfc_default_exec:s0
-/(vendor|system/vendor)/bin/hw/vendor\.mediatek\.hardware\.vgoservice u:object_r:vgoservice_exec:s0
 /(vendor|odm)/bin/hw/vendor\.oplus\.hardware\.charger-V[0-9]+-service u:object_r:hal_charger_oplus_exec:s0
 /(vendor|odm)/bin/hw/vendor-oplus-hardware-transmessage-V1-service u:object_r:transmessage_aidl_exec:s0
 /(vendor|odm)/bin/hw/vendor\.oplus\.hardware\.oplusSensor@1\.0-service u:object_r:hal_oplusSensor_default_exec:s0
@@ -873,7 +831,6 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.automotive\.audiocontrol@2\.0-service    u:object_r:hal_audiocontrol_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.bluetooth\.lmp_event-service\.default    u:object_r:hal_bluetooth_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.secure_element@1\.2-service-mediatek u:object_r:mtk_hal_secure_element_exec:s0
-/(system\/vendor|vendor)/bin/hw/vendor\.mediatek\.hardware\.hdcpwifidisplay@1\.0-service u:object_r:mtk_hal_hdcpwifidisplay_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.gatekeeper@1\.0-service\.beanpod\.lite  u:object_r:hal_gatekeeper_default_exec:s0
 /(odm|vendor|system/vendor)/bin/hw/vendor\.oplus\.hardware\.secure_element@1\.0-service u:object_r:hal_secure_element_default_exec:s0
 /(odm|vendor|system/vendor)/bin/hw/vendor\.oplus\.hardware\.secure_element@1\.2-service u:object_r:hal_secure_element_default_exec:s0
@@ -890,7 +847,6 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.sensors@2\.1-service\.multihal-mediatek   u:object_r:mtk_hal_sensors_exec:s0
 /(vendor|system/vendor)/bin/hw/vendor\.mediatek\.hardware\.mmagent@[0-9]+\.[0-9]+-service u:object_r:mtk_hal_mmagent_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks@1\.3-service-mtk-neuron            u:object_r:mtk_hal_neuralnetworks_exec:s0
-/(system\/vendor|vendor)/bin/hw/vendor\.mediatek\.hardware\.hdcpwifidisplay-service.optee u:object_r:mtk_hal_hdcpwifidisplay_exec:s0
 /(vendor|system/vendor|odm)/bin/hw/android\.hardware\.secure_element\@1\.2-service-goodix          u:object_r:hal_secure_element_oplus_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint-service\.example u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks-shim-service-mtk-legacy            u:object_r:mtk_hal_neuralnetworks_exec:s0
@@ -916,17 +872,14 @@
 /(vendor|system/vendor)/bin/hw/android\.hardware\.graphics\.allocator-V[0-9]+-service-mediatek u:object_r:hal_graphics_allocator_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks@1\.3-service-mtk-neuron-debug      u:object_r:mtk_hal_neuralnetworks_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks-shim-service-mtk-legacy-lazy       u:object_r:mtk_hal_neuralnetworks_exec:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks-shim-service-mtk-legacy-8788       u:object_r:mtk_hal_neuralnetworks_exec:s0
 /(vendor|odm|system/vendor)/bin/hw/vendor\.oplus\.hardware\.biometrics\.fingerprint@2\.1-service          u:object_r:hal_fingerprint_oplus_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.security\.keymint@3\.0-service\.trustonic_norkp u:object_r:hal_keymint_default_exec:s0
-/(vendor|system/vendor)/bin/hw/silead\.android\.hardware\.biometrics\.fingerprint-service\.example u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.camera\.provider(@2\.[0-9]+|-V[0-9]+)-service_64       u:object_r:hal_camera_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.usb\.gadget-aidl-service.mediatekv[0-9]+\.[0-9]+   u:object_r:mtk_hal_usb_exec:s0
 /(vendor|odm|system/vendor)/bin/hw/vendor\.oplus\.hardware\.biometrics\.fingerprintpay@1\.0-service          u:object_r:hal_fingerprintpay_oplus_exec:s0
 /(vendor|odm|system/vendor)/bin/hw/vendor\.oplus\.hardware\.biometrics\.fingerprint@2\.1-service_uff          u:object_r:hal_fingerprint_oplus_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.camera\.provider(@2\.[0-9]+|-V[0-9]+)-service-lazy     u:object_r:hal_camera_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks@1\.3-service-mtk-neuron-debug-lazy u:object_r:mtk_hal_neuralnetworks_exec:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.neuralnetworks-shim-service-mtk-legacy-lazy-8788  u:object_r:mtk_hal_neuralnetworks_exec:s0
 /(vendor|odm|system/vendor)/bin/hw/vendor\.oplus\.hardware\.biometrics\.fingerprint@2\.1-service_nouff          u:object_r:hal_fingerprint_oplus_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.camera\.provider(@2\.[0-9]+|-V[0-9]+)-service-lazy_64  u:object_r:hal_camera_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.automotive\.vehicle@V[1-3]-(default|emulator)-service u:object_r:hal_vehicle_default_exec:s0
@@ -960,8 +913,6 @@
 /dev/vow(/.*)?    u:object_r:vow_device:s0
 /dev/spm(/.*)?         u:object_r:spm_device:s0
 /dev/aed[0-9]+      u:object_r:aed_device:s0
-/dev/osl(/.*)?                        u:object_r:oslg_rootfs_file:s0
-/dev/shm(/.*)?                        u:object_r:oslg_rootfs_file:s0
 /sdcard/.faceauth(/.*)?        u:object_r:face_auth_file:s0
 /sdcard/.facedldata(/.*)?        u:object_r:face_dl_file:s0
 /dev/ccci.*          u:object_r:ccci_device:s0
@@ -1091,7 +1042,6 @@
 /vendor/lib(64)?/libgralloc_extra\.so                             u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libpqsharememory\.so                             u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libmtk_mali_utils\.so                  u:object_r:same_process_hal_file:s0
-/vendor/lib(64)?/hw/mapper\.powervr\.so                                                       u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/hw/vulkan\.mt[0-9]+\.so          u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libgpudataproducer\.so           u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/hw/mapper\.mediatek\.so                                                      u:object_r:same_process_hal_file:s0
@@ -1127,7 +1077,6 @@
 /vendor/lib(64)?/mt[0-9]+[a-z]*/libpq_cust_base\.so               u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/libnir_neon_driver_ndk.mtk.vndk\.so u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/mt[0-9]+[a-z]*/libmtk_mali_utils\.so   u:object_r:same_process_hal_file:s0
-/vendor/lib(64)?/hw/mt[0-9]+[a-z]*/mapper\.powervr\.so                                        u:object_r:same_process_hal_file:s0
 /vendor/lib(64)?/vendor\.mediatek\.hardware\.gpu@1\.0.so u:object_r:same_process_hal_file:s0
 /vendor/bin(/mt[0-9]+)?/(v3a)?vpud(-64b)?(\.mt[0-9]+)? u:object_r:vpud_native_exec:s0
 /vendor/lib(64)?/arm\.graphics-V[0-9]+-ndk_platform\.so           u:object_r:same_process_hal_file:s0
@@ -1224,7 +1173,6 @@
 /data/vendor/.tp(/.*)?              u:object_r:thermal_manager_data_file:s0
 /data/vendor/.img(/.*)? u:object_r:gpunn_data_file:s0
 /odm/bin/init.subsys.sh            u:object_r:subsystem_daemon_exec:s0
-/odm/bin/init.oplus.mm-vnd.sh        u:object_r:vendor_swap_enable_shell_exec:s0
 /factory_init\..* u:object_r:rootfs:s0
 /data/misc/log(/.*)? u:object_r:logmuch_data_file:s0
 /dev/ccu_rproc(/.*)? u:object_r:ccu_device:s0
@@ -1280,7 +1228,6 @@
 /dev/m_act_misc(/.*)?    u:object_r:m_act_misc_device:s0
 /dev/m_bio_misc(/.*)?    u:object_r:m_bio_misc_device:s0
 /data/vendor/t6(/.*)?      u:object_r:tkcore_data_file:s0
-/data/a2lrootfs(/.*)?                 u:object_r:oslg_rootfs_file:s0
 /data/anr/SF_RTT(/.*)?              u:object_r:sf_rtt_file:s0
 /data/nfc_socket(/.*)?              u:object_r:nfc_socket_file:s0
 /data/vendor/gps(/.*)?              u:object_r:gps_data_file:s0
@@ -1404,7 +1351,6 @@
 /vendor/firmware/tp(/.*)?  u:object_r:vendor_configs_file:s0
 /data/vendor/silead(/.*)?         u:object_r:oplus_fingerprint_file:s0
 /odm/bin/crossbuild(/.*)? u:object_r:odm_bin_crossbuild_file:s0
-/sys/class/leds/fan(/.*)?  u:object_r:oplus_fan_sysfs:s0
 /data/system/users/[0-9]+/smartbook_wallpaper  u:object_r:wallpaper_file:s0
 /data/data_tmpfs_log(/.*)?          u:object_r:data_tmpfs_log_file:s0
 /data/vendor/dumpsys(/.*)?          u:object_r:aee_dumpsys_vendor_file:s0
@@ -1459,8 +1405,6 @@
 /data/vendor/t_taglog(/.*)?         u:object_r:t_taglog_data_vendor_file:s0
 /odm/firmware/fastchg(/.*)?  u:object_r:vendor_configs_file:s0
 /vendor/firmware/emmc(/.*)?  u:object_r:vendor_configs_file:s0
-/data/vendor/liblight(/.*)? u:object_r:oplus_touch_data_file:s0
-/data/vendor/cam_ulog(/.*)?             u:object_r:vendor_camulog_vendor_data_file:s0
 /dev/block/by-name/lk(_[ab])?                       u:object_r:lk_block_device:s0
 /dev/block/by-name/gz([12]|_[ab])                   u:object_r:gz_block_device:s0
 /dev/block/by-name/dpm.*                            u:object_r:dpm_block_device:s0
@@ -1503,7 +1447,6 @@
 /sys/devices/platform/[a-z0-9]+.i2c/i2c-\d+/\d+-[a-z0-9]+/power_supply/sgm41512/wakeup[a-z0-9]* u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/(soc/)?[a-z0-9]+.i2c[0-9]?/i2c-[0-9]/[0-9]-[a-z0-9]+/leds/vibrator(/.*)?  u:object_r:sysfs_leds:s0
 /sys/devices/platform/[a-z0-9]+.i2c/i2c-\d+/\d+-[a-z0-9]+/power_supply/primary_chg/wakeup[a-z0-9]* u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/(soc/)?[a-z0-9]+.i2c[0-9]?/i2c-[0-9]+/[0-9]+-[a-z0-9]+/leds/aw22xxx_led(/.*)?  u:object_r:sysfs_leds:s0
 /sys/devices/platform/[a-z0-9]+.i2c/i2c-\d+/\d+-[a-z0-9]+/mt6360-chg.2.auto/power_supply/primary_chg/wakeup[a-z0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/[a-z0-9]+.pwrap/[a-z0-9]+.pwrap:mt6359p/mt6359p-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup[a-z0-9]* u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/[a-z0-9]+.pwrap/[a-z0-9]+.pwrap:mt6358-pmic/mt6358-gauge/power_supply/mtk-gauge/wakeup[a-z0-9]+ u:object_r:sysfs_wakeup:s0
@@ -1561,7 +1504,7 @@
 /dev/socket/wo_epdg_ipsec(/.*)?   u:object_r:wo_epdg_ipsec_socket:s0
 /dev/socket/rilproxy-atci(/.*)?   u:object_r:rilproxy_atci_socket:s0
 /mnt/vendor/protect_f/tee(/.*)?             u:object_r:tkcore_protect_data_file:s0
-/data/vendor/persist_hash(/.*)?     u:object_r:vendor_kohash_data_file:s0
+/mnt/vendor/persist/media(/.*)? u:object_r:media_persist_file:s0
 /vendor/etc/mali_platform.config u:object_r:same_process_hal_file:s0
 /dev/block/by-name/apusys(_[ab])?                   u:object_r:apusys_device:s0
 /dev/block/by-name/md1dsp(_[ab])?                   u:object_r:dsp_block_device:s0
@@ -1651,7 +1594,6 @@
 /dev/socket/rcs_volte_stack(/.*)? u:object_r:rcs_volte_stack_socket:s0
 /dev/socket/adb_atci_socket(/.*)? u:object_r:adb_atci_socket:s0
 /data/vendor_de/rpmb_status(/.*)?     u:object_r:vendor_data_file:s0
-/sys/class/leds/aw22xxx_led(/.*)? u:object_r:sysfs_leds:s0
 /data/vendor/secure_element(/.*)? u:object_r:secure_element_vendor_data_file:s0
 /vendor/bin/log_post_process.sh u:object_r:log_post_process_exec:s0
 /dev/socket/msap_uim_socket1(/.*)? u:object_r:gsmrild_socket:s0
@@ -1662,7 +1604,6 @@
 /dev/socket/msap_c2k_socket4(/.*)? u:object_r:gsmrild_socket:s0
 /data/vendor/fingerprint_ori(/.*)?    u:object_r:oplus_fingerprint_file:s0
 /mnt/vendor/persist/explorer(/.*)? u:object_r:explorer_vendor_file:s0
-/data/a2lrootfs/mnt/oslg/log(/.*)?    u:object_r:oslg_log_file:s0
 /dev/block/by-name/audio_dsp(_[ab])?                u:object_r:audio_dsp_block_device:s0
 /dev/block/by-name/mvpu_algo(_[ab])?                u:object_r:mvpu_algo_device:s0
 /dev/block/by-name/init_boot(_[ab])?                u:object_r:init_boot_block_device:s0
@@ -1673,7 +1614,6 @@
 /storage/persist/engineermode(/.*)?   u:object_r:persist_engineer_file:s0
 /dev/block/by-name/loader_ext(_[ab])?               u:object_r:loader_ext_block_device:s0
 /dev/block/by-name/connsys_bt(_[ab])?               u:object_r:connsys_bt_block_device:s0
-/sys/bus/i2c/drivers/sc83107/[0-9]+-[0-9a-z]{4}/wakeup/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /dev/socket/rild-mtk-modem-md2(/.*)? u:object_r:rild_mtk_modem_md2_socket:s0
 /dev/socket/thermal_hal_socket(/.*)? u:object_r:thermal_hal_socket:s0
 /dev/socket/adapter_eph_socket(/.*)?       u:object_r:adapter_eph_socket:s0
@@ -1681,17 +1621,14 @@
 /mnt/vendor/oplusreserve/media(/.*)?      u:object_r:oplus_reserve_media_file:s0
 /data/vendor/FactoryTestReport(/.*)?              u:object_r:factorytestreport_vendor_data_file:s0
 /dev/block/by-name/vendor_boot(_[ab])?              u:object_r:boot_block_device:s0
-/sys/devices/platform/1100f000.i2c/i2c-3/3-001a/power_supply/sgm41515/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /dev/block/by-name/oplusreserve.*    u:object_r:oplus_block_device:s0
 /mnt/vendor/oplusreserve/system(/.*)?     u:object_r:oplus_reserve_system_file:s0
 /mnt/vendor/persist/fingerprint(/.*)?    u:object_r:oplus_fingerprint_file:s0
-/data/vendor/camera_remote_dump(/.*)? u:object_r:vendor_camera_remote_dump_file:s0
 /dev/block/by-name/connsys_wifi(_[ab])?             u:object_r:connsys_wifi_block_device:s0
 /dev/block/by-name/connsys_gnss(_[ab])?             u:object_r:connsys_gnss_block_device:s0
 /vendor/firmware/valhall-1691526.wa u:object_r:same_process_hal_file:s0
 /data/vendor/optical_fingerprint(/.*)?    u:object_r:oplus_fingerprint_file:s0
 /mnt/vendor/persist/engineermode(/.*)?   u:object_r:persist_engineer_file:s0
-/my_engineering/etc/audio/vendor(/.*)?      u:object_r:vendor_media_file:s0
 /dev/block/platform/soc/11270000.ufshci/by-name/reserve.*    u:object_r:oplus_block_device:s0
 /dev/block/platform/soc/11270000.ufshci/by-name/oplus_custom    u:object_r:oplus_block_device:s0
 /dev/block/platform/soc/11270000.ufshci/by-name/oplusreserve.*    u:object_r:oplus_block_device:s0
@@ -1706,7 +1643,6 @@
 /sys/devices/platform/soc/11f01000.i2c/i2c-5/5-0034/11f01000.i2c:mt6375@34:mtk-gauge/power_supply/mt6375-gauge/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /mnt/vendor/oplusreserve/system/ssv(/.*)?        u:object_r:oplus_reserve_system_ssv:s0
 /sys/devices/platform/soc/soc:hbp@\d+/wakeup(/wakeup\d+)? u:object_r:sysfs_wakeup:s0
-/sys/bus/i2c/drivers/sc5891-driver/[0-9]+-[0-9a-z]{4}/wakeup/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /mnt/vendor/oplusreserve/system/flag(/.*)?        u:object_r:oplus_reserve_system_flag:s0
 /mnt/vendor/oplusreserve/media/oplus(/.*)?        u:object_r:oplus_reserve_media_oplus:s0
 /vendor/bin/hw/android\.hardware\.drm@[0-9]+\.[0-9]+-service\.widevine      u:object_r:hal_drm_widevine_exec:s0
@@ -1728,7 +1664,6 @@
 /sys/devices/platform/odm/odm:hbp@\d/wakeup\d*(/wakeup\d+)?$ u:object_r:sysfs_wakeup:s0
 /vendor/bin/hw/android\.hardware\.drm-service(-lazy)?\.widevine  u:object_r:hal_drm_widevine_exec:s0
 /dev/block/platform/bootdevice/by-name/reserve.*    u:object_r:oplus_block_device:s0
-/sys/devices/platform/soc/soc:pwm_fan/leds/fan(/.*)?  u:object_r:oplus_fan_sysfs:s0
 /dev/block/platform/bootdevice/by-name/oplusreserve.*    u:object_r:oplus_block_device:s0
 /sys/devices/platform/charger/power_supply/ac/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/odm/odm:oplus_satellite/wakeup(/wakeup\d+)? u:object_r:sysfs_wakeup:s0
@@ -1736,7 +1671,6 @@
 /sys/devices/virtual/synaptics_tcm_hbp/tcm_hbp0/wakeup\d+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/charger/power_supply/battery/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,cpa/oplus_mms/cpa/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/soc/soc:oplus,dischg_boost/wakeup/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,vooc/oplus_mms/vooc/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,comm/oplus_mms/common/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,monitor/oplus_mms/error/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
@@ -1751,13 +1685,9 @@
 /sys/devices/platform/battery-manager/power_supply/mtk-battery/wakeup\d*$ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,chg_gki/power_supply/battery/wakeup\d+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,mms_wired/oplus_mms/wired/usb/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/soc/soc:oplus,reverse_charge/oplus_mms/reverse/wakeup\d+ u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/soc/soc:oplus,chg_recovery/oplus_mms/state_keep/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,mms_gauge/oplus_mms/gauge/battery/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/soc/soc:oplus,dischg_boost/oplus_mms/dischg_boost/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,chg_wls/oplus_mms/wireless/wireless/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /sys/devices/platform/soc/soc:oplus,retention_charge/oplus_mms/retention/wakeup\d+ u:object_r:sysfs_wakeup:s0
-/sys/devices/platform/soc/soc:oplus,dual_cells_protection/oplus_mms/protection/wakeup[0-9]+ u:object_r:sysfs_wakeup:s0
 /dev/etb         u:object_r:etb_device:s0
 /dev/otp                   u:object_r:otp_device:s0
 /dev/hrm               u:object_r:hrm_device:s0
@@ -1786,6 +1716,7 @@
 /dev/ttyC5     u:object_r:nwkopt_device:s0
 /dev/rpmb0       u:object_r:teei_rpmb_device:s0
 /dev/esfp0                        u:object_r:egis_finger_device:s0
+/dev/ttyS1                             u:object_r:ttps_device:s0
 /dev/ttyS2                             u:object_r:ttps_device:s0
 /dev/pn553 u:object_r:nfc_device:s0
 /dev/stpgps        u:object_r:mnld_device:s0
@@ -1810,19 +1741,16 @@
 /dev/ttyUSB3   u:object_r:tty_device:s0
 /dev/ttyUSB4   u:object_r:tty_device:s0
 /dev/ttyACM0           u:object_r:ttyACM_device:s0
-/dev/videogo u:object_r:videogo_device:s0
 /dev/teeperf u:object_r:teeperf_device:s0
 /dev/teei_fp      u:object_r:teei_fp_device:s0
 /dev/utr_tui      u:object_r:utr_tui_device:s0
 /dev/osvelte u:object_r:osvelte_device:s0
 /dev/esim-en     u:object_r:esim_en_device:s0
-/dev/sec_dev u:object_r:oplus_wls_device:s0
 /dev/ktvdevw 	u:object_r:oplus_ktv_device:s0
 /dev/tms_nfc           u:object_r:nfc_device:s0
 /dev/tms_ese           u:object_r:secure_element_device:s0
 /dev/wls_dev u:object_r:oplus_wls_device:s0
 /dev/slc_dev u:object_r:oplus_slc_device:s0
-/dev/tfa98xx    u:object_r:tfa98xx_device:s0
 /dev/ufs-bsg0      u:object_r:bsg_device:s0
 /dev/gpu_pdma          u:object_r:gpu_device:s0
 /dev/ccci_aud            u:object_r:ccci_aud_device:s0
@@ -1873,7 +1801,7 @@
 /dev/socket/rpc                  u:object_r:rpc_socket:s0
 /dev/t-base-tui    u:object_r:mobicore_tui_device:s0
 /dev/block/sdc3             u:object_r:oplus_block_device:s0
-/dev/iccmcu_dev               u:object_r:iccspi_device:s0
+/dev/block/sdc4             u:object_r:oplus_block_device:s0
 /dev/block/zram0       u:object_r:swap_block_device:s0
 /dev/fw_log_wifi    u:object_r:fw_log_wifi_device:s0
 /dev/mmcblk0rpmb u:object_r:rpmb_device:s0
@@ -1912,7 +1840,6 @@
 /dev/ccci_md_log_rx    u:object_r:ccci_mdl_device:s0
 /odm/bin/socket_all                     u:object_r:ttpsd_exec:s0
 /dev/R801_satellite                     u:object_r:ttps_device:s0
-/dev/powermodel_shm u:object_r:oplus_powermodel_shm_device:s0
 /dev/dma_heap/mtk_mm                             u:object_r:dmabuf_system_heap_device:s0
 /dev/socket/rild-via           u:object_r:rild_via_socket:s0
 /dev/nebula-ipc-dev0   u:object_r:tee_device:s0
@@ -1989,7 +1916,7 @@
 /proc/oplusVersion/serialID u:object_r:oplus_project_proc:s0
 /odm/bin/hw/bdsatelliterild                u:object_r:bdsatelliterild_exec:s0
 /odm/bin/hw/ttsatelliterild          u:object_r:rild_exec:s0
-/dev/socket/oplus_dnsproxyd	u:object_r:oplus_dnsproxyd_socket:s0
+/dev/socket/oplus_dnsproxyd    u:object_r:oplus_dnsproxyd_socket:s0
 /dev/dma_heap/mtk_svp_region                     u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/dma_heap/mtk_wfd_region                     u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/block/by-name/boot_para                        u:object_r:boot_para_block_device:s0
@@ -2015,6 +1942,8 @@
 /dev/dma_heap/mtk_svp_page-uncached              u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/dma_heap/mtk_wfd_page-uncached              u:object_r:dmabuf_system_secure_heap_device:s0
 /proc/ufs_oplus_dir/ufs_oplus_ioctl u:object_r:nand_healthinfo_proc:s0
+/sys/kernel/oplus_display/dim_alpha  u:object_r:alpha_sysfs:s0
+/sys/kernel/oplus_display/panel_pwr  u:object_r:sysfs_disp_hbm:s0
 /dev/dma_heap/mtk_prot_page-uncached             u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/dma_heap/mtk_svp_region-aligned             u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/dma_heap/mtk_wfd_region-aligned             u:object_r:dmabuf_system_secure_heap_device:s0
@@ -2023,17 +1952,20 @@
 /postinstall/bin/mtk_plpath_utils_ota u:object_r:postinstall_file:s0
 /dev/dma_heap/mtk_2d_fr_region-aligned           u:object_r:dmabuf_system_secure_heap_device:s0
 /dev/dma_heap/mtk_sapu_data_shm_region           u:object_r:dmabuf_system_secure_heap_device:s0
+/sys/kernel/oplus_display/dim_dc_alpha  u:object_r:alpha_sysfs:s0
 /odm/bin/hw/android\.hardware\.ir-service u:object_r:hal_ir_default_exec:s0
 /dev/dma_heap/mtk_sapu_engine_shm_region         u:object_r:dmabuf_system_secure_heap_device:s0
+/sys/kernel/oplus_display/max_brightness      u:object_r:oplus_sysfs:s0
 /proc/mtk_lpm/spm/oplus_rpmh_master_stats                       u:object_r:oplus_rpmh_stats_proc:s0
 /proc/mtk_lpm/cpuidle/spm/oplus_rpmh_stats                      u:object_r:oplus_rpmh_stats_proc:s0
+/sys/kernel/oplus_display/oplus_brightness          u:object_r:oplus_sysfs:s0
 /dev/dma_heap/mtk_sapu_data_shm_region-aligned   u:object_r:dmabuf_system_secure_heap_device:s0
+/sys/kernel/oplus_display/oplus_max_brightness      u:object_r:oplus_sysfs:s0
 /odm/bin/hw/vendor\.oplus\.hardware\.hdcp\.service u:object_r:hal_oplus_hdcp_default_exec:s0
 /odm/bin/hw/android\.hardware\.weaver-service\.nxp                                  u:object_r:vendor_hal_weaver_default_exec:s0
 /dev/dma_heap/mtk_sapu_engine_shm_region-aligned u:object_r:dmabuf_system_secure_heap_device:s0
 /vendor/bin/hw/arm\.mali\.platform-service\.mediatek u:object_r:mtk_hal_mali_platform_default_exec:s0
 /proc/mtk_lpm/cpuidle/spm/oplus_rpmh_master_stats                 u:object_r:oplus_rpmh_stats_proc:s0
-/vendor/bin/hw/android\.hardware\.gatekeeper-service.tee u:object_r:hal_gatekeeper_default_exec:s0
 /dev/block/platform/bootdevice/by-name/oplus_custom    u:object_r:oplus_block_device:s0
 /odm/bin/hw/vendor\.oplus\.hardware\.hdcp\.service-lazy u:object_r:hal_oplus_hdcp_default_exec:s0
 /odm/bin/hw/android\.hardware\.vibrator-service\.example u:object_r:hal_vibrator_default_exec:s0

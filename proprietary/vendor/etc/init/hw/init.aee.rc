@@ -34,7 +34,7 @@ on property:persist.vendor.aeev.boot.reason.status=done && property:ro.vendor.ae
     start aeev_set_last_shutdown_v2
 
 on property:persist.vendor.aeev.fatal.underrun=enable
-    write /sys/bus/platform/drivers/emiisu_drv/emiisu_ctrl 0xdecddecd
+    write /sys/bus/platform/drivers/emiisu_drv/emiisu_ctrl 0xdec5dec5
 
 on property:persist.vendor.aeev.fatal.underrun=disable
-    write /sys/bus/platform/drivers/emiisu_drv/emiisu_ctrl 0xdec0dec0
+    write /sys/bus/platform/drivers/emiisu_drv/emiisu_ctrl 0xdecadeca

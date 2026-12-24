@@ -1,0 +1,17 @@
+{
+    "PinLibs": [
+    "/vendor/lib64/lib3a.awb.core.so",
+    "/vendor/lib64/libdpframework.so",
+    "/vendor/lib64/libapusys.so",
+    "/vendor/lib64/libvpu.so",
+    "/vendor/lib64/lib3a.aishutter.models.so",
+    "/vendor/lib64/gc02m1_mipi_raw23707_IdxMgr.so",
+    "/odm/lib64/gc02m1_mipi_raw23707_tuning.so",
+    "/odm/lib64/hi1634q_mipi_raw23707_tuning.so",
+    "/odm/lib64/s5kjn1_mipi_raw23707_tuning.so",
+    "/vendor/lib64/hi1634q_mipi_raw23707_IdxMgr.so",
+    "/vendor/lib64/s5kjn1_mipi_raw23707_IdxMgr.so"
+    ]
+
+    }
+

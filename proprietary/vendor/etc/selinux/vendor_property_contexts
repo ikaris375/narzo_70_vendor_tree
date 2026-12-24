@@ -1,4 +1,4 @@
-#line 1 "system/sepolicy/flagging/flagging_macros"
+#line 1 "system/sepolicy/flagging/te_macros"
 ####################################
 # is_flag_enabled(flag, rules)
 # SELinux rules which apply only if given feature is turned on
@@ -434,7 +434,6 @@ ro.vendor.bluetooth.a2dp_aac_vbr.is_disabled       u:object_r:vendor_mtk_bt_aac_
 persist.vendor.bluetooth.connection_improve        u:object_r:vendor_mtk_default_prop:s0
 persist.vendor.bluetooth.mtk_bt_am_feature         u:object_r:vendor_mtk_default_prop:s0
 persist.vendor.bluetooth.mtk_bt_cp_feature         u:object_r:vendor_mtk_default_prop:s0
-persist.vendor.bluetooth.leaudio_datapath_uart     u:object_r:vendor_mtk_default_prop:s0
 
 vendor.bluetooth.performance. u:object_r:vendor_mtk_bt_perf_prop:s0
 ro.vendor.bt.connac3                               u:object_r:vendor_mtk_bt_connac3_prop:s0
@@ -862,14 +861,14 @@ vendor.mtk.ufs. u:object_r:vendor_mtk_ufs_prop:s0
 ro.boot.perf_state u:object_r:vendor_mtk_boot_perf_prop:s0
 
 # MTK MFRC property
-vendor.mfrc.        u:object_r:vendor_mtk_mfrc_prop:s0
-vendor.mtk.mfrc.    u:object_r:vendor_mtk_mfrc_prop:s0
+vendor.debug.forcibly_enable_mfrc u:object_r:vendor_mtk_default_prop:s0
+vendor.mfrc.turnkey.enabled              u:object_r:vendor_mtk_default_prop:s0
+vendor.mfrc.enabled                      u:object_r:vendor_mtk_default_prop:s0
+vendor.mfrc.targetFPS                    u:object_r:vendor_mtk_default_prop:s0
+vendor.mfrc.qualityMode                  u:object_r:vendor_mtk_default_prop:s0
 
 # PDF enhancement property
 vendor.mtk.pdfenhance  u:object_r:vendor_mtk_pdf_enhancement_prop:s0
-
-# HEIF decoder property
-vendor.media.heif.highThreshold u:object_r:vendor_mtk_heif_decode_prop:s0
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/k6877v1_64/newline"
 
 #line 1 "device/mediatek/sepolicy/debug/vendor/property_contexts"
@@ -899,19 +898,16 @@ vendor.mbrain.enabled u:object_r:vendor_mtk_mbrain_prop:s0
 vendor.mtkdbgv.enabled u:object_r:vendor_mtk_mbrain_prop:s0
 vendor.mtkdbgo.enabled u:object_r:vendor_mtk_mbrain_prop:s0
 
-# t_taglog
-vendor.mtk.t_taglog.ie.enable u:object_r:vendor_mtk_t_taglog_prop:s0
-vendor.mtk.t_taglog.ee.enable u:object_r:vendor_mtk_t_taglog_prop:s0
-vendor.mtk.t_taglog.enable    u:object_r:vendor_mtk_t_taglog_prop:s0
-
 # Thinmd mdl_coll property
 vendor.mdl_coll.mtk.sd_logging_status u:object_r:vendor_mtk_mdl_coll_sd_logging_status_prop:s0
 
 # Thinmd mdl_ctrl property
 vendor.mdl_ctrl.sd_start u:object_r:vendor_mtk_mdl_ctrl_sd_start_type_prop:s0
 
-# MTK MFRC property
-vendor.debug.forcibly_enable_mfrc u:object_r:vendor_mtk_mfrc_prop:s0
+# t_taglog
+vendor.mtk.t_taglog.ie.enable u:object_r:vendor_mtk_t_taglog_prop:s0
+vendor.mtk.t_taglog.ee.enable u:object_r:vendor_mtk_t_taglog_prop:s0
+vendor.mtk.t_taglog.enable    u:object_r:vendor_mtk_t_taglog_prop:s0
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/k6877v1_64/newline"
 
 #line 1 "device/mediatek/sepolicy/third_party/vendor/property_contexts"
@@ -961,17 +957,11 @@ vendor.touchdaemon.olc.type                  u:object_r:vendor_oplus_touchdaemon
 persist.odm.radio.virtualcomm  u:object_r:vendor_sts_prop:s0
 #endif /* OPLUS_VIRTUAL_MODEM_COMM */
 
-#ifdef OPLUS_FEATURE_SATELLITE_COMM
-#Wuxiaoyu@NETWORK.ARCH, 2024/12/31, Add for satellite communication
-ro.vendor.oplus.radio.satellite_tt_support u:object_r:vendor_oplus_prop:s0
-#endif
-
 #ifdef OPLUS_FEATURE_FINGERPRINT
 #zhipeng.ma@BSP.Biometrics.Fingerprint, 2023/06/09, modify for face
 persist.vendor.oplus.face.sdk.version  u:object_r:vendor_oplus_bsp_face_version:s0
 persist.vendor.oplus.face.model.version  u:object_r:vendor_oplus_bsp_face_version:s0
 persist.vendor.face.updateflag  u:object_r:vendor_oplus_bsp_face_version:s0
-vendor.oplus.face.bigmodel.support u:object_r:vendor_oplus_bsp_face_prop:s0
 vendor.oplus.face.count.enumerated u:object_r:vendor_oplus_bsp_face_count_enumerated:s0
 #endif
 
@@ -989,24 +979,8 @@ vendor.oplus.under.water.camera.status u:object_r:vendor_oplus_underwater_prop:s
 #Added by Meilin.Zhou@PSW.BSP.Security for overseas generate key 2024/01/24
 ro.vendor.oplus.oversea_oem      u:object_r:vendor_oplus_overseas_prop:s0
 
-#liuzhiwen@BSP.Stability,2024/3/22,add for OPLUS_FEATURE_AGING_TEST
-persist.vendor.ddr.vcorefs.config u:object_r:vendor_oplus_prop:s0 
-
-#ifdef OPLUS_FEATURE_DISPLAY
-#Six.Xu@MM.Display.LCD, 2025/01/10, add for oplus display debug
-ro.vendor.oplus.display.debug. u:object_r:vendor_oplus_display_prop:s0
-#endif /* OPLUS_FEATURE_DISPLAY */
-
 #Add by Chunguang.Zeng@CHG.BSP for Super Power-Saving
 persist.vendor.battery_value_min    u:object_r:vendor_battery_value_min_prop:s0
-
-#ZhaoWeican@NETWORK.RF, 2025/07/10, Add for read icc prop
-persist.vendor.oplus.icc.module.enable u:object_r:vendor_oplus_radio_prop:s0
-
-#Added by Wanjun.Tian@Platform.Security 2025/11/29, Add for security risk check
-ro.vendor.oplus.security.risk.enable u:object_r:vendor_oplus_prop:s0
-#line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/k6877v1_64/newline"
-
 #line 1 "vendor/oplus/system/sepolicy/ossi_mtk/vendor/property_contexts"
 
 # ==============================================
@@ -1340,45 +1314,16 @@ vendor.bluetooth.performance.game_ultra u:object_r:vendor_oplus_prop:s0
 
 #le.LI@MULTIMEDIA.AUDIODRIVER.HAL, 2024/07/01, add permission to change nxp alg
 persist.vendor.speech.alg.provider u:object_r:vendor_oplus_audio_prop:s0
-# TMS NFC properties
-vendor.tms.nfc.                u:object_r:vendor_tms_nfc_prop:s0
-
-#ifdef OPLUS_FEATURE_BT_CUSTOMER_NVRAM
-#Shenhaojie@CONNECTIVITY.BT.BASIC 2024/09/27 add for support bt nvram backup
-persist.vendor.bt.nvram_backup_support u:object_r:vendor_oplus_bt_nvram_backup_prop:s0
-#endif
-
-#Zhao.Pan@MULTIMEDIA.AUDIODRIVER.HAL, 2024/10/09, add permission for audio daemon
-vendor.audio.daemon.trigger.count u:object_r:vendor_oplus_prop:s0
-vendor.audio.daemon.hal.reset.time u:object_r:vendor_oplus_prop:s0
-vendor.audio.daemon.adsp.reset.time u:object_r:vendor_oplus_prop:s0
 
 #liping@MULTIMEDIA.DISPLAY.PANEL, 2024/10/06, add for isu debug
 persist.vendor.aeev.fatal.underrun    u:object_r:vendor_mtk_persist_aeev_prop:s0
+# TMS NFC properties
+vendor.tms.nfc.                u:object_r:vendor_tms_nfc_prop:s0
+
 #ifdef OPLUS_BUG_COMPATIBILITY
 # Liukang@MULTIMEDIA.AUDIOSERVER.FRAMEWORK, 2023/03/21, Add for fixing the volume and power consuming issue for upgrading projects
 ro.vendor.audio.downmix.attenuation    u:object_r:vendor_oplus_prop:s0
 #endif /* OPLUS_BUG_COMPATIBILITY */
-
-#Jiawei Zhang, move these definition from private to vendor because vendor_oplus_prop is a vendor type
-#ifdef OPLUS_FEATURE_AISR
-#Jing.Deng@MULTIMEDIA.MEDIASERVER, 2021/03/17, Add AiSR feature for MTK.
-vendor.oplus.media.vpp.osie_sr.on          u:object_r:vendor_oplus_prop:s0
-#endif /*OPLUS_FEATURE_AISR*/
-
-#Fenggui.yan@PSW.Tech.MM.MediaServer, 2019/3/14, add for dolby security check
-ro.vendor.dolby.dax.version    u:object_r:vendor_oplus_prop:s0
-ro.vendor.dolby.model    u:object_r:vendor_oplus_prop:s0
-ro.vendor.dolby.device   u:object_r:vendor_oplus_prop:s0
-ro.vendor.dolby.manufacturer   u:object_r:vendor_oplus_prop:s0
-ro.vendor.dolby.brand    u:object_r:vendor_oplus_prop:s0
-#GuoFeng.Li@MULTIMEDIA, 2022/8/16, add for DC
-ro.vendor.display.dc.brightness.threshold    u:object_r:vendor_oplus_prop:s0
-ro.vendor.display.dc.brightness.customization    u:object_r:vendor_oplus_prop:s0
-
-vendor.oplus.pcengine.              u:object_r:vendor_oslg_prop:s0
-persist.vendor.oplus.pcengine.      u:object_r:vendor_oslg_prop:s0
-ro.vendor.oplus.pcengine.           u:object_r:vendor_oslg_prop:s0
 #line 1 "out/soong/.intermediates/system/sepolicy/contexts/vendor_property_contexts/android_common/k6877v1_64/newline"
 
 #line 1 "system/sepolicy/reqd_mask/property_contexts"

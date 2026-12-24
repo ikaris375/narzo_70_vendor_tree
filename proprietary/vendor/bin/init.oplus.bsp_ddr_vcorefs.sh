@@ -13,70 +13,64 @@ echo " ***** STARTING DVFS STRESS ***** "
 echo "=== modem shutdown ==="
 muxreport 3
 
-# ============ initialize dram_aging_dconfig.log for DDR LV/NV + UFS G4/G5 test begin============
-initialize_dram_aging_dconfig_log() {
-    touch /cache/factory/dram_aging_dconfig.log
-    chmod 666 /cache/factory/dram_aging_dconfig.log
-    FILEPATH="/vendor/bin/dconfig"
-    TIMEOUT=60
-    until [ -f "$FILEPATH" ]; do
-        echo wait for /vendor/bin/dconfig >> /cache/factory/dram_aging_dconfig.log
-        sleep 1
-        TIMEOUT=$((TIMEOUT-1))
-        if [ "$TIMEOUT" -eq 0 ]; then
-            echo timeout
-            exit 1
-        fi
-    done
-    echo wait end >> /cache/factory/dram_aging_dconfig.log
-}
-initialize_dram_aging_dconfig_log
-# ============ initialize dram_aging_dconfig.log for DDR LV/NV + UFS G4/G5 test end============
+touch /cache/factory/dram_aging_dconfig.log
+chmod 666 /cache/factory/dram_aging_dconfig.log
 
-# ============ dconfig set for DDR LV/NV + UFS G4/G5 test begin============
-dconfig_set_nv_lv() {
-    setprop persist.debug.ddr.ufs.mode normal
-    if [ -f /mnt/vendor/oplusreserve/factory/mode.txt ]; then
-        chmod 666 /mnt/vendor/oplusreserve/factory/mode.txt
-        DDR_UFS_TEST_MODE=$(cat "/mnt/vendor/oplusreserve/factory/mode.txt")
-        if [ $DDR_UFS_TEST_MODE = "G4=TRUE" ]; then
-            echo G4=TRUE match > /cache/factory/dram_aging_dconfig.log
-            # set DDR LV, then reboot sblmemtest
-            dconfig set 36 44 47 50 53 56 59 >> /cache/factory/dram_aging_dconfig.log
-            dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
-            echo G4_Aging > /mnt/vendor/oplusreserve/factory/mode.txt
-            /system/bin/reboot sblmemtest
-        elif [ $DDR_UFS_TEST_MODE = "G4_Aging" ]; then
-            echo G4_Aging match >> /cache/factory/dram_aging_dconfig.log
-            dconfig status >> /cache/factory/dram_aging_dconfig.log
-            setprop persist.debug.ddr.ufs.mode LV_G4
-        elif [ $DDR_UFS_TEST_MODE = "G4=FASLE" ]; then
-            echo G4=FASLE match > /cache/factory/dram_aging_dconfig.log
-            # set DDR NV, then reboot sblmemtest
-            dconfig set 35 43 46 49 52 55 58 >> /cache/factory/dram_aging_dconfig.log
-            dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
-            echo Not_G4_Aging > /mnt/vendor/oplusreserve/factory/mode.txt
-            /system/bin/reboot sblmemtest
-        elif [ $DDR_UFS_TEST_MODE = "Not_G4_Aging" ]; then
-            echo Not_G4_Aging match >> /cache/factory/dram_aging_dconfig.log
-            dconfig status >> /cache/factory/dram_aging_dconfig.log
-            # set DDR LV, take effect when next reboot
-            dconfig set 36 44 47 50 53 56 59 >> /cache/factory/dram_aging_dconfig.log
-            dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
-            setprop persist.debug.ddr.ufs.mode NV_G5
-        else
-            echo mode not match >> /cache/factory/dram_aging_dconfig.log
-            setprop persist.debug.ddr.ufs.mode unexpected
-        fi
-    else
-        echo mode.txt not exist >> /cache/factory/dram_aging_dconfig.log
-        setprop persist.debug.ddr.ufs.mode mode_not_exist
+FILEPATH="/vendor/bin/dconfig"
+TIMEOUT=60
+until [ -f "$FILEPATH" ]; do
+    echo wait for /vendor/bin/dconfig >> /cache/factory/dram_aging_dconfig.log
+    sleep 1
+    TIMEOUT=$((TIMEOUT-1))
+    if [ "$TIMEOUT" -eq 0 ]; then
+        echo timeout
+        exit 1
     fi
-}
-dconfig_set_nv_lv
-ddr_ufs_test_mode=`getprop persist.debug.ddr.ufs.mode`
-echo persist.debug.ddr.ufs.mode is $ddr_ufs_test_mode >> /cache/factory/dram_aging_dconfig.log
-# ============ dconfig set for DDR LV/NV + UFS G4/G5 test end============
+done
+
+echo wait end >> /cache/factory/dram_aging_dconfig.log
+
+setprop persist.debug.ddr.ufs.mode normal
+if [ -f /mnt/vendor/oplusreserve/factory/mode.txt ]; then
+    chmod 666 /mnt/vendor/oplusreserve/factory/mode.txt
+    DDR_UFS_TEST_MODE=$(cat "/mnt/vendor/oplusreserve/factory/mode.txt")
+    if [ $DDR_UFS_TEST_MODE = "G4=TRUE" ]; then
+        echo G4=TRUE match > /cache/factory/dram_aging_dconfig.log
+        # set DDR LV, then reboot sblmemtest
+        dconfig set 36 44 47 50 53 56 59 >> /cache/factory/dram_aging_dconfig.log
+        dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
+        echo G4_Aging > /mnt/vendor/oplusreserve/factory/mode.txt
+        /system/bin/reboot sblmemtest
+    elif [ $DDR_UFS_TEST_MODE = "G4_Aging" ]; then
+        echo G4_Aging match >> /cache/factory/dram_aging_dconfig.log
+        dconfig status >> /cache/factory/dram_aging_dconfig.log
+        setprop persist.debug.ddr.ufs.mode LV_G4
+    elif [ $DDR_UFS_TEST_MODE = "G4=FASLE" ]; then
+        echo G4=FASLE match > /cache/factory/dram_aging_dconfig.log
+        # set DDR NV, then reboot sblmemtest
+        dconfig set 35 43 46 49 52 55 58 >> /cache/factory/dram_aging_dconfig.log
+        dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
+        echo Not_G4_Aging > /mnt/vendor/oplusreserve/factory/mode.txt
+        /system/bin/reboot sblmemtest
+    elif [ $DDR_UFS_TEST_MODE = "Not_G4_Aging" ]; then
+        echo Not_G4_Aging match >> /cache/factory/dram_aging_dconfig.log
+        dconfig status >> /cache/factory/dram_aging_dconfig.log
+        # set DDR LV, take effect when next reboot
+        dconfig set 36 44 47 50 53 56 59 >> /cache/factory/dram_aging_dconfig.log
+        dd if=/dev/zero of=/dev/block/by-name/dram_para bs=64 count=1 conv=notrunc >> /cache/factory/dram_aging_dconfig.log
+        setprop persist.debug.ddr.ufs.mode NV_G5
+    else
+        echo mode not match >> /cache/factory/dram_aging_dconfig.log
+        setprop persist.debug.ddr.ufs.mode unexpected
+    fi
+else
+    echo mode.txt not exist >> /cache/factory/dram_aging_dconfig.log
+    setprop persist.debug.ddr.ufs.mode mode_not_exist
+fi
+
+prop=`getprop persist.debug.ddr.ufs.mode`
+echo persist.debug.ddr.ufs.mode is $prop >> /cache/factory/dram_aging_dconfig.log
+
 
 platform=`getprop ro.board.platform`
 
@@ -88,153 +82,36 @@ fi
 
 NUM_DVFSRC_OPP=$(($(cat ${DVFSRC_PATH}dvfsrc_num_opps)-1))
 
-# ============ find and check the first line of OPP information based on ]: begin============
-opp_line_number=$(grep -n ']:' ${DVFSRC_PATH}dvfsrc_opp_table | head -n 1 | cut -d: -f1)
-if [ "$opp_line_number" = "" ]; then
-    echo "opp_line_number is none"
-    touch /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-    chmod 666 /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-    echo "dvfsrc_opp_table format has changed, can't find ]:" > /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-    /system/bin/reboot reboot_eng_at_fail
+if [ ${#DDR_Freq_List[*]} == 0 ]; then
+    if [ -f /cache/factory/DDR_Freq_Config.csv ]; then
+        echo "/cache/factory/DDR_Freq_Config.csv exist"
+        DDR_Freq_Config="/cache/factory/DDR_Freq_Config.csv"
+        while read line; do
+            echo "${line[@]}"
+        done < "$DDR_Freq_Config"
+        echo $line
+        BAK_IFS=$IFS
+        IFS=','
+        DDR_Freq_List=($line)
+        echo "DDR_Freq_List Length: ${#DDR_Freq_List[*]}"
+        echo "DDR_Freq_List: ${DDR_Freq_List[@]}"
+        IFS=$BAK_IFS
+    else
+        echo "/cache/factory/DDR_Freq_Config.csv not exist"
+        DDR_Freq_List=()
+        for i in  $(seq 0 $(($NUM_DVFSRC_OPP+1))); do
+            if [ $i == 0 ]; then
+                DDR_Freq_List[i]="MTK"
+            else
+                DDR_Freq_List[i]=$(($i-1))
+            fi
+        done
+        echo "DDR_Freq_List Length: ${#DDR_Freq_List[*]}"
+        echo "DDR_Freq_List: ${DDR_Freq_List[@]}"
+    fi
 fi
-echo "opp_line_number is $opp_line_number"
 
-check_dvfsrc_opp_table_node() {
-    line_content=$(sed -n "${opp_line_number}p" ${DVFSRC_PATH}dvfsrc_opp_table)
-    if [[ "$line_content" != *"bps"* && "$line_content" != *"khz"* ]]; then
-        touch /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-        chmod 666 /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-        echo "dvfsrc_opp_table format has changed, can't find bps or khz" > /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-        echo "line $opp_line_number content is $line_content" >> /cache/factory/dram_aging_dvfsrc_opp_table_format_warning.log
-        /system/bin/reboot reboot_eng_at_fail
-    fi
-}
-check_dvfsrc_opp_table_node
-# ============ find and check the first line of OPP information based on ]: begin ============
-
-# ============ initialize DDR_OPP_MASK_LIST, mask some DDR opp that Vcore <= 0.65V for UFS G5 test begin ============
-DDR_OPP_MASK_LIST=()
-initialize_ddr_mask_list() {
-    mask_index=0
-    for i in  $(seq 0 $(($NUM_DVFSRC_OPP))); do
-        opp=$(($i+$opp_line_number))
-        p=p
-        line=$opp$p
-        # find OPP_VCORE and DDR_OPP based on ]:
-        # for example:
-        # mt6895 dvfsrc_opp_table format : [OPP26]: 575000   uv 800000   khz
-        # mt6991 dvfsrc_opp_table format : [86 ]:545000, 1532  Mbps [0]
-        OPP_VCORE=$(sed -n $line ${DVFSRC_PATH}dvfsrc_opp_table | grep -o ']:[[:space:]]*[0-9]*' | grep -o '[0-9]*')
-        DDR_OPP=$(sed -n $line ${DVFSRC_PATH}dvfsrc_opp_table | grep -o '\[[^]]*\]:' | grep -o '[0-9]*' | head -n 1)
-        if [ $OPP_VCORE -le 650000 ]; then
-            DDR_OPP_MASK_LIST[mask_index]=$DDR_OPP
-                echo "DDR_OPP is $DDR_OPP, Vcore is $OPP_VCORE, mask"
-            mask_index=$mask_index+1
-        fi
-    done
-}
-initialize_ddr_mask_list
-echo "DDR_OPP_MASK_LIST Length: ${#DDR_OPP_MASK_LIST[*]}"
-echo "DDR_OPP_MASK_LIST: ${DDR_OPP_MASK_LIST[@]}"
-# ============ initialize DDR_OPP_MASK_LIST, mask some DDR opp that Vcore <= 0.65V for UFS G5 test end ============
-
-# ============ initialize DDR_Freq_List for ddr random frequency test begin ============
-initialize_ddr_freq_list() {
-    if [ ${#DDR_Freq_List[*]} == 0 ]; then
-        if [ -f /cache/factory/DDR_Freq_Config.csv ]; then
-            echo "/cache/factory/DDR_Freq_Config.csv exist"
-            DDR_Freq_Config="/cache/factory/DDR_Freq_Config.csv"
-            while read line; do
-                echo "${line[@]}"
-            done < "$DDR_Freq_Config"
-            echo $line
-            BAK_IFS=$IFS
-            IFS=','
-            DDR_Freq_List=($line)
-            echo "DDR_Freq_List Length: ${#DDR_Freq_List[*]}"
-            echo "DDR_Freq_List: ${DDR_Freq_List[@]}"
-            IFS=$BAK_IFS
-        else
-            echo "/cache/factory/DDR_Freq_Config.csv not exist"
-            DDR_Freq_List=()
-            for i in  $(seq 0 $(($NUM_DVFSRC_OPP+1))); do
-                if [ $i == 0 ]; then
-                    DDR_Freq_List[i]="MTK"
-                else
-                    DDR_Freq_List[i]=$(($i-1))
-                fi
-            done
-            echo "DDR_Freq_List Length: ${#DDR_Freq_List[*]}"
-            echo "DDR_Freq_List: ${DDR_Freq_List[@]}"
-        fi
-    fi
-}
-initialize_ddr_freq_list
 NUM_DVFSRC_OPP=$((${#DDR_Freq_List[*]}-1))
-# ============ initialize DDR_Freq_List for ddr random frequency test end ============
-
-# ============ find UFSG5_DDR_MIN_OPP and UFSG5_DDR_MAX_OPP in DDR_Freq_List for UFS G5 test begin ============
-DDR_Freq_List_Min_Index=$((${#DDR_Freq_List[*]}-1))
-DDR_Freq_List_Max_Index=1
-UFSG5_DDR_MIN_OPP=${DDR_Freq_List[$DDR_Freq_List_Min_Index]}
-UFSG5_DDR_MAX_OPP=${DDR_Freq_List[$DDR_Freq_List_Max_Index]}
-find_ufsG5_ddr_min_opp() {
-    p=p
-    min_line=$((UFSG5_DDR_MIN_OPP+opp_line_number))
-    # find OPP_VCORE based on ]:
-    OPP_VCORE=$(sed -n $min_line$p ${DVFSRC_PATH}dvfsrc_opp_table | grep -o ']:[[:space:]]*[0-9]*' | grep -o '[0-9]*')
-
-    while [ OPP_VCORE -le 650000 ]
-    do
-        DDR_Freq_List_Min_Index=$((DDR_Freq_List_Min_Index-1))
-        if [[ $DDR_Freq_List_Min_Index == 0 && "$ddr_ufs_test_mode" == "NV_G5" ]]; then
-            touch /cache/factory/dram_aging_ddr_opp_warning.log
-            chmod 666 /cache/factory/dram_aging_ddr_opp_warning.log
-            echo "DDR_Freq_List: ${DDR_Freq_List[@]}" > /cache/factory/dram_aging_ddr_opp_warning.log
-            echo "UFSG5_DDR_MIN_OPP is $UFSG5_DDR_MIN_OPP, vcore <= 0.65v, can't do UFS G5 test" >> /cache/factory/dram_aging_ddr_opp_warning.log
-            /system/bin/reboot reboot_eng_at_fail
-        fi
-        UFSG5_DDR_MIN_OPP=${DDR_Freq_List[$DDR_Freq_List_Min_Index]}
-        min_line=$((UFSG5_DDR_MIN_OPP+opp_line_number))
-        OPP_VCORE=$(sed -n $min_line$p ${DVFSRC_PATH}dvfsrc_opp_table | grep -o ']:[[:space:]]*[0-9]*' | grep -o '[0-9]*')
-        echo "OPP VCORE is $OPP_VCORE"
-    done
-}
-find_ufsG5_ddr_min_opp
-echo "UFSG5_DDR_MIN_OPP is $UFSG5_DDR_MIN_OPP"
-
-find_ufsG5_ddr_max_opp() {
-    p=p
-    max_line=$((UFSG5_DDR_MAX_OPP+opp_line_number))
-    # find OPP_VCORE based on ]:
-    OPP_VCORE=$(sed -n $max_line$p ${DVFSRC_PATH}dvfsrc_opp_table | grep -o ']:[[:space:]]*[0-9]*' | grep -o '[0-9]*')
-
-    while [ OPP_VCORE -le 650000 ]
-    do
-        DDR_Freq_List_Max_Index=$((DDR_Freq_List_Max_Index+1))
-        if [[ $DDR_Freq_List_Max_Index -gt $NUM_DVFSRC_OPP && "$ddr_ufs_test_mode" == "NV_G5" ]]; then
-            touch /cache/factory/dram_aging_ddr_opp_warning.log
-            chmod 666 /cache/factory/dram_aging_ddr_opp_warning.log
-            echo "DDR_Freq_List: ${DDR_Freq_List[@]}" > /cache/factory/dram_aging_ddr_opp_warning.log
-            echo "UFSG5_DDR_MAX_OPP is $UFSG5_DDR_MAX_OPP, vcore <= 0.65v, can't do UFS G5 test" >> /cache/factory/dram_aging_ddr_opp_warning.log
-            /system/bin/reboot reboot_eng_at_fail
-        fi
-        UFSG5_DDR_MAX_OPP=${DDR_Freq_List[$DDR_Freq_List_Max_Index]}
-        max_line=$((UFSG5_DDR_MAX_OPP+opp_line_number))
-        OPP_VCORE=$(sed -n $max_line$p ${DVFSRC_PATH}dvfsrc_opp_table | grep -o ']:[[:space:]]*[0-9]*' | grep -o '[0-9]*')
-        echo "OPP VCORE is $OPP_VCORE"
-    done
-}
-find_ufsG5_ddr_max_opp
-echo "UFSG5_DDR_MAX_OPP is $UFSG5_DDR_MAX_OPP"
-# ============ find UFSG5_DDR_MIN_OPP and UFSG5_DDR_MAX_OPP in DDR_Freq_List for UFS G5 test end ============
-
-
-SOC_PATH="/sys/devices/platform/soc"
-UFS_PATH=(`ls $SOC_PATH | grep ufshci`)
-echo $UFS_PATH
-UFS_CLKSCALE_CONTROL_PATH=$SOC_PATH/$UFS_PATH/clkscale/clkscale_control
-echo $UFS_CLKSCALE_CONTROL_PATH
 
 do_ddr_vcorefs_switch(){
     if [ $1 -gt 10 ]
@@ -274,9 +151,9 @@ do_ddr_vcorefs_random(){
     fi
 
     ddr_ufs_test_mode=`getprop persist.debug.ddr.ufs.mode`
-    if [ "$ddr_ufs_test_mode" != "NV_G5" ]; then
+    if [ "$ddr_ufs_test_mode" = "LV_G4" ]; then
         ## Fixed UFS  vcore low requirement
-        echo 3 > $UFS_CLKSCALE_CONTROL_PATH
+        echo 3 > /sys/devices/platform/soc/16810000.ufshci/clkscale/clkscale_control
     fi
 
     for i in $(seq 1 ${ntest})
@@ -291,11 +168,7 @@ do_ddr_vcorefs_random(){
                 echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
             fi
         else
-            if [[ "$ddr_ufs_test_mode" == "NV_G5" && " ${DDR_OPP_MASK_LIST[@]} " == *" $fix_opp "* ]]; then
-                continue
-            else
-                echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
-            fi
+            echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
         fi
         cat ${DVFSRC_PATH}dvfsrc_dump | grep -e uv -e "DDR       :"
     done
@@ -303,18 +176,8 @@ do_ddr_vcorefs_random(){
 
 do_ddr_vcorefs_max(){
     echo 1 > ${DVFSRC_PATH}dvfsrc_enable
-
-    ddr_ufs_test_mode=`getprop persist.debug.ddr.ufs.mode`
-    if [ "$ddr_ufs_test_mode" != "NV_G5" ]; then
-        ## Fixed UFS  vcore low requirement
-        echo 3 > $UFS_CLKSCALE_CONTROL_PATH
-    fi
-
     DDR_Freq_List_Index=1
     fix_opp=${DDR_Freq_List[$DDR_Freq_List_Index]}
-    if [ "$ddr_ufs_test_mode" == "NV_G5" ]; then
-        fix_opp=$UFSG5_DDR_MAX_OPP
-    fi
     echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
     echo 0 > ${DVFSRC_PATH}dvfsrc_enable
     for i in $(seq 1 ${ntest})
@@ -352,9 +215,9 @@ do_ddr_vcorefs_min(){
     fi
 
     ddr_ufs_test_mode=`getprop persist.debug.ddr.ufs.mode`
-    if [ "$ddr_ufs_test_mode" != "NV_G5" ]; then
+    if [ "$ddr_ufs_test_mode" = "LV_G4" ]; then
         ## Fixed UFS  vcore low requirement
-        echo 3 > $UFS_CLKSCALE_CONTROL_PATH
+        echo 3 > /sys/devices/platform/soc/16810000.ufshci/clkscale/clkscale_control
     fi
     #echo "fix vcore 0.55v and dram 1866M"
     #echo "fix vcore 0.58v and dram 800M"
@@ -364,9 +227,6 @@ do_ddr_vcorefs_min(){
     else
         DDR_Freq_List_Index=$((${#DDR_Freq_List[*]}-1))
         fix_opp=${DDR_Freq_List[$DDR_Freq_List_Index]}
-        if [ "$ddr_ufs_test_mode" == "NV_G5" ]; then
-            fix_opp=$UFSG5_DDR_MIN_OPP
-        fi
         echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
     fi
 
@@ -407,31 +267,27 @@ do_ddr_vcorefs_longstep_random(){
     fi
 
     ddr_ufs_test_mode=`getprop persist.debug.ddr.ufs.mode`
-    if [ "$ddr_ufs_test_mode" != "NV_G5" ]; then
+    if [ "$ddr_ufs_test_mode" = "LV_G4" ]; then
         ## Fixed UFS  vcore low requirement
-        echo 3 > $UFS_CLKSCALE_CONTROL_PATH
+        echo 3 > /sys/devices/platform/soc/16810000.ufshci/clkscale/clkscale_control
     fi
 
     #fix_opp=$(($RANDOM%$NUM_DVFSRC_OPP))
     DDR_Freq_List_Index=$(($RANDOM%(($NUM_DVFSRC_OPP))+1))
+    fix_opp=${DDR_Freq_List[$DDR_Freq_List_Index]}
     for i in $(seq 1 ${ntest})
     do
         sleep $T_DVFS_INTERVAL
         L_step=$(($RANDOM%5))
-        DDR_Freq_List_Index=$(($DDR_Freq_List_Index+10+$L_step))
-        DDR_Freq_List_Index=$(($DDR_Freq_List_Index%$NUM_DVFSRC_OPP))
-        fix_opp=${DDR_Freq_List[$DDR_Freq_List_Index]}
+        fix_opp=$(($fix_opp+10+$L_step))
+        fix_opp=$(($fix_opp%$NUM_DVFSRC_OPP))
         if [ x"$platform" = x"mt6877" ]; then
             #Disable vcore 0.55v
             if [[ $fix_opp -ne 14 && $fix_opp -ne 19 && $fix_opp -ne 24 && $fix_opp -ne 29 ]]; then
                 echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
             fi
         else
-            if [[ "$ddr_ufs_test_mode" == "NV_G5" && " ${DDR_OPP_MASK_LIST[@]} " == *" $fix_opp "* ]]; then
-                continue
-            else
-                echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
-            fi
+            echo $fix_opp > ${DVFSRC_PATH}dvfsrc_force_vcore_dvfs_opp
         fi
         cat ${DVFSRC_PATH}dvfsrc_dump | grep -e uv -e "DDR       :"
     done

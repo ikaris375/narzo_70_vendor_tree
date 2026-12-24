@@ -10,10 +10,7 @@ echo "Just for CPU DVFS Debug"
 ntest=4000
 delay=0.3    ## 300ms
 
-lit_cfrqs=(1)
-mid_cfrqs=(1)
-big_cfrqs=(1)
-gold_cfrqs=(1)
+platform=`getprop ro.board.platform`
 
 CPUFREQ_INFO_PATH="/sys/devices/system/cpu/cpufreq"
 CPUFREQ_LIST_PATH="scaling_available_frequencies"
@@ -21,131 +18,80 @@ CPUFREQ_CURFREQ_PATH="scaling_cur_freq"
 CPUFREQ_MAX_PATH="scaling_max_freq"
 CPUFREQ_MIN_PATH="scaling_min_freq"
 
-policies_temp=(`ls $CPUFREQ_INFO_PATH`)
+policies=(0 4 7)
 
-policies=()
-for element in "${policies_temp[@]}"; do
-    number=$(echo $element | grep -o '[0-9][0-9]*')
-    echo number is $number
-    policies+=($number)
-done
-
-if [ x"${#policies[*]}" = x"2" ]; then
-    lit_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_LIST_PATH`)
-    big_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_LIST_PATH`)
-    echo ${lit_cfrqs[*]}
-    echo ${big_cfrqs[*]}
-elif [ x"${#policies[*]}" = x"3" ]; then
-    lit_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_LIST_PATH`)
-    big_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_LIST_PATH`)
-    gold_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_LIST_PATH`)
-    echo ${lit_cfrqs[*]}
-    echo ${big_cfrqs[*]}
-    echo ${gold_cfrqs[*]}
-else
-    lit_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_LIST_PATH`)
-    mid_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_LIST_PATH`)
-    big_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_LIST_PATH`)
-    gold_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[3]}/$CPUFREQ_LIST_PATH`)
-    echo ${lit_cfrqs[*]}
-    echo ${mid_cfrqs[*]}
-    echo ${big_cfrqs[*]}
-    echo ${gold_cfrqs[*]}
-fi
-
-
-cpu_freq_switch() {
-    if [ x"${#policies[*]}" = x"2" ]; then
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_max_freq
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_min_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_max_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_min_freq
-    elif [ x"${#policies[*]}" = x"3" ]; then
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_max_freq
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_min_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_max_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_min_freq
-        echo ${gold_cfrqs[g]} > /sys/devices/system/cpu/cpufreq/policy${policies[2]}/scaling_max_freq
-        echo ${gold_cfrqs[g]} > /sys/devices/system/cpu/cpufreq/policy${policies[2]}/scaling_min_freq
-    else
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_max_freq
-        echo ${lit_cfrqs[l]} > /sys/devices/system/cpu/cpufreq/policy${policies[0]}/scaling_min_freq
-        echo ${mid_cfrqs[m]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_max_freq
-        echo ${mid_cfrqs[m]} > /sys/devices/system/cpu/cpufreq/policy${policies[1]}/scaling_min_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[2]}/scaling_max_freq
-        echo ${big_cfrqs[b]} > /sys/devices/system/cpu/cpufreq/policy${policies[2]}/scaling_min_freq
-        echo ${gold_cfrqs[g]} > /sys/devices/system/cpu/cpufreq/policy${policies[3]}/scaling_max_freq
-        echo ${gold_cfrqs[g]} > /sys/devices/system/cpu/cpufreq/policy${policies[3]}/scaling_min_freq
-    fi
-}
-
+lit_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_LIST_PATH`)
+big_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_LIST_PATH`)
+gold_cfrqs=(`cat $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_LIST_PATH`)
 
 display_freq() {
-    if [ x"${#policies[*]}" = x"2" ]; then
-       echo "policy"${policies[0]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[1]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_CURFREQ_PATH)
-    elif [ x"${#policies[*]}" = x"3" ]; then
-       echo "policy"${policies[0]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[1]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[2]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_CURFREQ_PATH)
-    else
-       echo "policy"${policies[0]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[1]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[2]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_CURFREQ_PATH)
-       echo "policy"${policies[3]} "cur_freq: "$(< $CPUFREQ_INFO_PATH/policy${policies[3]}/$CPUFREQ_CURFREQ_PATH)
-    fi
+    echo "policy0 cur_freq: " $(< $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_CURFREQ_PATH)
+    echo "policy4 cur_freq: " $(< $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_CURFREQ_PATH)
+    echo "policy7 cur_freq: " $(< $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_CURFREQ_PATH)
 }
 
-#cpu dvfs random
+#cpu dvfs ramdom
 do_cpudvfs_random(){
     for i in $(seq 1 ${ntest})
     do
         l=$(($RANDOM%${#lit_cfrqs[@]}))
-        m=$(($RANDOM%${#mid_cfrqs[@]}))
-        b=$(($RANDOM%${#big_cfrqs[@]}))
-        g=$(($RANDOM%${#gold_cfrqs[@]}))
+        g=$(($RANDOM%${#big_cfrqs[@]}))
+        gg=$(($RANDOM%${#gold_cfrqs[@]}))
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
 
-        cpu_freq_switch
         display_freq
         sleep ${delay}
     done
 }
 
-#cpu dvfs fix min
-do_cpudvfs_fixOPPmin(){
+#cpu dvfs fixOPPmax
+do_cpudvfs_fixOPPmax(){
     echo "cpu dvfs fixOPPmin"
     for i in $(seq 1 ${ntest})
     do
         l=0
-        m=0
-        b=0
         g=0
+        gg=0
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
 
-        cpu_freq_switch
         display_freq
         sleep ${delay}
     done
 }
 
 
-#cpu dvfs fix max
-do_cpudvfs_fixOPPmax(){
+#cpu dvfs fixOPPmin
+do_cpudvfs_fixOPPmin(){
     echo "cpu dvfs fixOPPmax"
     for i in $(seq 1 ${ntest})
     do
         l=${#lit_cfrqs[@]}-1
-        m=${#mid_cfrqs[@]}-1
-        b=${#big_cfrqs[@]}-1
-        g=${#gold_cfrqs[@]}-1
+        g=${#big_cfrqs[@]}-1
+        gg=${#gold_cfrqs[@]}-1
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
 
-        cpu_freq_switch
         display_freq
         sleep ${delay}
     done
 }
 
 
-#cpu dvfs max_min
+#cpu dvfs OPPmax-OPPmin
 do_cpudvfs_OPPmax_OPPmin(){
     echo "cpu dvfs fixOPP0"
     for i in $(seq 1 ${ntest})
@@ -153,17 +99,19 @@ do_cpudvfs_OPPmax_OPPmin(){
         check=$(($RANDOM%2))
         if [ $check -eq 0 ]; then
             l=0
-            m=0
-            b=0
             g=0
+            gg=0
         else
             l=${#lit_cfrqs[@]}-1
-            m=${#mid_cfrqs[@]}-1
-            b=${#big_cfrqs[@]}-1
-            g=${#gold_cfrqs[@]}-1
+            g=${#big_cfrqs[@]}-1
+            gg=${#gold_cfrqs[@]}-1
         fi
-
-        cpu_freq_switch
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
         display_freq
         sleep ${delay}
     done
@@ -172,106 +120,77 @@ do_cpudvfs_OPPmax_OPPmin(){
 do_cpudvfs_longstep_random(){
     echo "cpu dvfs long step random"
     llen=$((${#lit_cfrqs[@]}-1))
-    mlen=$((${#mid_cfrqs[@]}-1))
-    blen=$((${#big_cfrqs[@]}-1))
-    glen=$((${#gold_cfrqs[@]}-1))
-
+    glen=$((${#big_cfrqs[@]}-1))
+    gglen=$((${#gold_cfrqs[@]}-1))
+    lcurrent=0
+    gcurrent=0
+    ggcurrent=0
     lmid=$(($llen/2))
-    mmid=$(($mlen/2))
-    bmid=$(($blen/2))
     gmid=$(($glen/2))
-
-    l=0
-    m=0
-    b=0
-    g=0
-
+    ggmid=$(($gglen/2))
     for i in $(seq 1 ${ntest})
     do
+        do_cpuhotplug
+
         lstep=$(($(($RANDOM%$(($llen-5))))+5))
-        mstep=$(($(($RANDOM%$(($mlen-5))))+5))
-        bstep=$(($(($RANDOM%$(($blen-5))))+5))
         gstep=$(($(($RANDOM%$(($glen-5))))+5))
+        ggstep=$(($(($RANDOM%$(($gglen-5))))+5))
 
-
-        if [ $l -lt $lstep ]; then
-            l=$(($l+$lstep))
+        if [ $lcurrent -lt $lstep ]; then
+            lcurrent=$(($lcurrent+$lstep))
         else
-            l=$(($l-$lstep))
+            lcurrent=$(($lcurrent-$lstep))
         fi
-
-        if [ $m -lt $mstep ]; then
-            m=$(($m+$mstep))
+        if [ $gcurrent -lt $gstep ]; then
+            gcurrent=$(($gcurrent+$gstep))
         else
-            m=$(($m-$mstep))
+            gcurrent=$(($gcurrent-$gstep))
         fi
-
-        if [ $b -lt $bstep ]; then
-            b=$(($b+$bstep))
+        if [ $ggcurrent -lt $ggstep ]; then
+            ggcurrent=$(($ggcurrent+$ggstep))
         else
-            b=$(($b-$bstep))
+            ggcurrent=$(($ggcurrent-$ggstep))
         fi
 
-        if [ $g -lt $gstep ]; then
-            g=$(($g+$gstep))
-        else
-            g=$(($g-$gstep))
+        if [ $lcurrent -lt 0 ]; then
+            lcurrent=0
+        fi
+        if [ $gcurrent -lt 0 ]; then
+            gcurrent=0
+        fi
+        if [ $ggcurrent -lt 0 ]; then
+            ggcurrent=0
         fi
 
-        if [ $l -lt 0 ]; then
-            l=0
+        if [ $lcurrent -eq $llen ]; then
+            lcurrent=$llen
+        fi
+        if [ $gcurrent -eq $glen ]; then
+            gcurrent=$glen
+        fi
+        if [ $ggcurrent -eq $gglen ]; then
+            ggcurrent=$gglen
         fi
 
-        if [ $m -lt 0 ]; then
-            m=0
+        if [ $lcurrent -gt $llen ]; then
+            lcurrent=$llen
+        fi
+        if [ $gcurrent -gt $glen ]; then
+            gcurrent=$glen
+        fi
+        if [ $ggcurrent -gt $gglen ]; then
+            ggcurrent=$gglen
         fi
 
-        if [ $b -lt 0 ]; then
-            b=0
-        fi
-
-        if [ $g -lt 0 ]; then
-            g=0
-        fi
-
-        if [ $l -eq $llen ]; then
-            l=$llen
-        fi
-
-        if [ $m -eq $mlen ]; then
-            m=$mlen
-        fi
-
-        if [ $b -eq $blen ]; then
-            b=$blen
-        fi
-
-        if [ $g -eq $glen ]; then
-            gt=$glen
-        fi
-
-        if [ $l -gt $llen ]; then
-            l=$llen
-        fi
-
-        if [ $m -gt $mlen ]; then
-            m=$mlen
-        fi
-
-        if [ $b -gt $blen ]; then
-            b=$blen
-        fi
-
-        if [ $g -gt $glen ]; then
-            g=$glen
-        fi
-
-        echo cpudvfs longstep_random litc is $l
-        echo cpudvfs longstep_random midc is $m
-        echo cpudvfs longstep_random bigc is $b
-        echo cpudvfs longstep_random goldc is $g
-
-        cpu_freq_switch
+        echo ${lit_cfrqs[lcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[lcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[gcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[gcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[ggcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[ggcurrent]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
+        echo ${lcurrent}
+        echo ${gcurrent}
+        echo ${ggcurrent}
         display_freq
         sleep ${delay}
     done
@@ -280,37 +199,41 @@ do_cpudvfs_longstep_random(){
 do_cpudvfs_shortstep_random(){
     echo "cpu dvfs short step random"
     l=$(($RANDOM%${#lit_cfrqs[@]}))
-    m=$(($RANDOM%${#mid_cfrqs[@]}))
-    b=$(($RANDOM%${#big_cfrqs[@]}))
-    g=$(($RANDOM%${#gold_cfrqs[@]}))
-
+    g=$(($RANDOM%${#big_cfrqs[@]}))
+    gg=$(($RANDOM%${#gold_cfrqs[@]}))
     for i in $(seq 1 ${ntest})
     do
+        do_cpuhotplug
+        LL_step=$(($RANDOM%3))
         L_step=$(($RANDOM%3))
-        M_step=$(($RANDOM%3))
-        B_step=$(($RANDOM%3))
-        G_step=$(($RANDOM%3))
+        SL_step=$(($RANDOM%3))
 
-        l=$(($l+1+$L_step))
-        m=$(($m+1+$M_step))
-        b=$(($b+1+$B_step))
-        g=$(($g+1+$G_step))
+        l=$(($l+1+$LL_step))
+        g=$(($g+1+$L_step))
+        gg=$(($gg+1+$SL_step))
 
         l=$(($l%${#lit_cfrqs[@]}))
-        b=$(($b%${#big_cfrqs[@]}))
-        m=$(($m%${#mid_cfrqs[@]}))
-        g=$(($g%${#gold_cfrqs[@]}))
+        g=$(($g%${#big_cfrqs[@]}))
+        gg=$(($gg%${#gold_cfrqs[@]}))
 
-        echo cpudvfs shortstep_random litc is $l
-        echo cpudvfs shortstep_random midc is $m
-        echo cpudvfs shortstep_random bigc is $b
-        echo cpudvfs shortstep_random goldc is $g
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MAX_PATH
+        echo ${lit_cfrqs[l]} > $CPUFREQ_INFO_PATH/policy${policies[0]}/$CPUFREQ_MIN_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MAX_PATH
+        echo ${big_cfrqs[g]} > $CPUFREQ_INFO_PATH/policy${policies[1]}/$CPUFREQ_MIN_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MAX_PATH
+        echo ${gold_cfrqs[gg]} > $CPUFREQ_INFO_PATH/policy${policies[2]}/$CPUFREQ_MIN_PATH
 
-        cpu_freq_switch
         display_freq
         sleep ${delay}
     done
 }
+
+
+#cpu Hotplug ittle cpu core >=2, big core >=0
+do_cpuhotplug(){
+    # little cpu core >=2, big core >=0
+}
+
 
 enable_cpu_hotplug_dvfs_test(){
     while [ 1 ]
@@ -415,4 +338,4 @@ enable_cpu_hotplug_dvfs_test_manual(){
 }
 
 enable_cpu_hotplug_dvfs_test
-#enable_cpu_hotplug_dvfs_test_manual
+enable_cpu_hotplug_dvfs_test_manual

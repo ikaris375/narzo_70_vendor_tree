@@ -29,7 +29,6 @@ vendor.mediatek.hardware.camera.uievent.IUIEvent/default u:object_r:mtk_hal_uiev
 vendor.mediatek.hardware.camera.atms.IATMs/default u:object_r:mtk_hal_atms_service:s0
 vendor.mediatek.hardware.camera.aovservice.IAovService/default u:object_r:mtk_hal_aov_service:s0
 vendor.mediatek.hardware.camera.isphal.IISPModule/internal/1 u:object_r:mtk_hal_isphal_service:s0
-vendor.mediatek.hardware.camera.postproc.IPostDevice/default u:object_r:mtk_hal_postproc_service:s0
 vendor.mediatek.hardware.gnss.batching.IMtkGnssBatching/default u:object_r:mtk_hal_batching_service:s0
 vendor.mediatek.hardware.gnss.IMtkGnss/default u:object_r:hal_gnss_service:s0
 vendor.mediatek.hardware.mtkradioex.data.IMtkRadioExData/slot1           u:object_r:hal_radio_service:s0
@@ -127,10 +126,7 @@ vendor.mediatek.hardware.dmc.IDmcService/default u:object_r:mtk_hal_dmc_service:
 vendor.mediatek.hardware.apmonitor.IApmService/default u:object_r:mtk_hal_apm_service:s0
 vendor.mediatek.hardware.dplanner2.IDPlanner/default               u:object_r:mtk_hal_dplanner_service:s0
 mapper/mediatek         u:object_r:hal_graphics_allocator_service:s0
-mapper/powervr          u:object_r:hal_graphics_mapper_service:s0
 vendor.mediatek.hardware.apuware.xrp.INeuronXrp/default u:object_r:hal_neuralnetworks_service:s0
-vendor.mediatek.hardware.hdcpwifidisplay.IHDCPWIFIDisplay/default u:object_r:mtk_hal_hdcpwifidisplay_service:s0
-android.hardware.camera.provider.ICameraProvider/external/0          u:object_r:hal_camera_service:s0
 vendor.mediatek.hardware.aee.IAee/AEE u:object_r:mtk_hal_aee_service:s0
 vendor.mediatek.hardware.log.ILog/default                 u:object_r:mtk_hal_log_service:s0
 vendor.mediatek.hardware.log.ILog/ModemLogHidlServer      u:object_r:mtk_hal_log_service:s0
@@ -146,20 +142,6 @@ vendor.oplus.hardware.subsys_interface.subsys_radio.ISubsysRadio/slot1    u:obje
 vendor.oplus.hardware.subsys_interface.subsys_radio.ISubsysRadio/slot2    u:object_r:hal_subsys_service:s0
 vendor.oplus.hardware.radio.IRadioStable/OplusRadio0  u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.radio.IRadioStable/OplusRadio1  u:object_r:hal_radio_service:s0
-android.hardware.radio.data.IRadioData/vircomm1                         u:object_r:hal_radio_service:s0
-android.hardware.radio.data.IRadioData/vircomm2                         u:object_r:hal_radio_service:s0
-android.hardware.radio.ims.IRadioIms/vircomm1                           u:object_r:hal_radio_service:s0
-android.hardware.radio.ims.IRadioIms/vircomm2                           u:object_r:hal_radio_service:s0
-android.hardware.radio.messaging.IRadioMessaging/vircomm1               u:object_r:hal_radio_service:s0
-android.hardware.radio.messaging.IRadioMessaging/vircomm2               u:object_r:hal_radio_service:s0
-android.hardware.radio.modem.IRadioModem/vircomm1                       u:object_r:hal_radio_service:s0
-android.hardware.radio.modem.IRadioModem/vircomm2                       u:object_r:hal_radio_service:s0
-android.hardware.radio.network.IRadioNetwork/vircomm1                   u:object_r:hal_radio_service:s0
-android.hardware.radio.network.IRadioNetwork/vircomm2                   u:object_r:hal_radio_service:s0
-android.hardware.radio.sim.IRadioSim/vircomm1                           u:object_r:hal_radio_service:s0
-android.hardware.radio.sim.IRadioSim/vircomm2                           u:object_r:hal_radio_service:s0
-android.hardware.radio.voice.IRadioVoice/vircomm1                       u:object_r:hal_radio_service:s0
-android.hardware.radio.voice.IRadioVoice/vircomm2                       u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.appradioaidl.IAppRadioStable/OplusAppRadio0  u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.appradioaidl.IAppRadioStable/OplusAppRadio1  u:object_r:hal_radio_service:s0
 vendor.oplus.hardware.ormsHalService.IOrmsAidlHalService/default  u:object_r:oplus_orms_aidl_hal_service:s0
@@ -220,9 +202,6 @@ hal_pogo_keyboard_service                                   u:object_r:hal_pogo_
 vendor.oplus.hardware.pogo_keyboard::IPogoKeyboard          u:object_r:hal_pogo_keyboard_service:s0
 vendor.oplus.hardware.pogo_keyboard.IPogoKeyboard/default   u:object_r:hal_pogo_keyboard_service:s0
 pogokeyboard                                                u:object_r:pogo_keyboard_service:s0
-vendor.oplus.hardware.camera_audio.ICameraAudioService/default u:object_r:hal_camera_audio_service:s0
-com.google.android.moseyservice.IMoseyService/default   u:object_r:mosey_service:s0
-com.google.pixel.moseyservice.IMoseyService/default u:object_r:mosey_service:s0
 vendor.oplus.hardware.hdcp.IHdcp/default  u:object_r:hal_oplus_hdcp_service:s0
 vendor.oplus.hardware.stability.oplus_project.IOplusProject/default  u:object_r:hal_project_aidl_service:s0
 vendor.oplus.hardware.sendextcamcmd.ISendExtCamCmdService/default u:object_r:hal_sendextcamcmd_service:s0
@@ -240,4 +219,3 @@ android.hardware.media.c2.IComponentStore/dolby u:object_r:hal_codec2_service:s0
 android.hardware.audio.core.IModule/virtual u:object_r:hal_audio_service:s0
 vendor.tms.tmsnfc_aidl.ITmsNfc/default      u:object_r:tmsnfc_aidl_service:s0
 vendor.tms.tmsese_aidl.ITmsEse/default      u:object_r:tmsese_aidl_service:s0
-com.silead.fingerprintService    u:object_r:silead_fp_service:s0

@@ -28,7 +28,6 @@
     tls_version="1"
     sha_version="0"
     aosp_profile_enable="true"
-    imsi_enable="true"
   />
 
 </mtk_agps_profiles>

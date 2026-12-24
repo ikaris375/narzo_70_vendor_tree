@@ -1,16 +1,19 @@
-# Realme Narzo 70 (RMX3869) stock vendor payload for LineageOS 23
+# Realme Narzo 70 (RMX3869) LineageOS 23 proprietary vendor payload
 
-Vendor-only repository for RMX3869 / Realme project 23707. It packages the stock vendor and vendor_dlkm payloads extracted from the supplied Android 16 OTA RMX3869_11.F.66_2660_202611121724.
+This branch contains the complete proprietary partition payload extracted from the RMX3869 Android 15 firmware `RMX3869export_11_15.0.0.940EX01_2025110205230000.zip` (project 23707, product `k6877v1_64`, device `RE5C86L1`, security patch 2025-10-01).
 
 ## Contents
 
-- proprietary/vendor/: extracted stock vendor partition (7,445 regular files and 225 symlinks).
-- proprietary/vendor_dlkm/: extracted stock vendor_dlkm payload (273 kernel modules and metadata).
-- proprietary-files.txt: inventory of packaged vendor and vendor_dlkm entries.
-- symlinks.txt: preserved vendor symlink targets.
-- vendor.mk: copy rules for a device tree to inherit.
-- Android.bp: Soong namespace declaration.
+- `proprietary/vendor/`: stock vendor partition.
+- `proprietary/vendor_dlkm/`: stock vendor_dlkm partition, 265 kernel modules plus metadata.
+- `proprietary/odm/`: stock ODM partition.
+- `proprietary/odm_dlkm/`: stock ODM DLKM metadata; this image contains no kernel modules.
+- `proprietary/system_dlkm/`: stock system_dlkm partition.
+- `proprietary-files.txt` and `symlinks.txt`: extracted payload inventories.
+- `vendor.mk`: copy rules for the separate RMX3869 device tree.
 
-## Compatibility status
+## Kernel compatibility
 
-The blobs come from the matching RMX3869 project 23707 firmware. The stock vendor_dlkm modules declare 6.6.118-android15-8-o-gc7acaf38481a-4k; they cannot be used with the current 6.6.89 baseline kernel. This repository contains vendor payload only. The LOS 23 device configuration belongs in the separate narzo_70_device_tree repository. Kernel/module ABI reconciliation and a full LOS 23 build/test remain outstanding.
+The stock boot image kernel reports `6.6.82-android15-8-o-g125f9846e4d8-4k`, built with Android Clang 18 based on r510928. All 265 vendor_dlkm modules report that same vermagic. These blobs must be paired with a kernel and module build using the matching Android 15 6.6 GKI base and RMX3869 project configuration. They are not compatible with the separate F.66 6.6.118 blobs or the current 6.6.89 baseline as-is. Do not change vermagic to mask an ABI mismatch.
+
+This is a proprietary blob payload branch, not a complete device bring-up. The device configuration and kernel source are maintained in their separate repositories.

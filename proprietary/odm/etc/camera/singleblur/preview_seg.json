@@ -1,0 +1,32 @@
+{
+    "module": "previewSeg",
+    "comment":
+    [
+        "QCOM performanceMode(BALANCED , HIGH_PERFORMANCE , POWER_SAVER , SYSTEM_SETTINGS , SUSTAINED_HIGH_PERFORMANCE ,",
+        "BURST , LOW_POWER_SAVER , HIGH_POWER_SAVER , LOW_BALANCED)",
+        "MTK nnapi and neuron delegate performanceMode(kLowPower , kFastSingleAnswer , kSustainedSpeed)",
+        "MTK neuron runtime performance(NEURONRUNTIME_PREFER_PERFORMANCE,NEURONRUNTIME_PREFER_POWER)",
+        "QCOM SegMode(DSP, GPU, CPU)",
+        "MTK SegMode(CPU, NNAPI, NEURON_DELEGATE, NEURON_RUNTIME)",
+        "MTK BoostValue mode(int(0~100), 101 Hint to notify the underlying scheduler to use the profiled boost value.)",
+        "MTK Scale: for MTK neuron runtime dequanti",
+        "MTK ZeroPoint: for MTK neuron runtime dequanti"
+    ],
+    "product": "next_A",
+    "VENDOR": "MTK",
+    "MTK_VERSION":"5.0",
+    "param":
+    [
+        {
+            "product_name": "next_A",
+            "SegMode": "NEURON_RUNTIME",
+            "Resolution":224,
+            "PerformanceMode":"NEURONRUNTIME_PREFER_POWER",
+            "BoostValue":100,
+            "DynamicFrames": true,
+            "DropFrames": false,
+            "Scale":0.22255752980709076,
+            "ZeroPoint":127
+        }
+    ]
+}

@@ -1,0 +1,54 @@
+{
+    "module": "segdepth_hairmatting",
+    "comment":
+    [
+        "QCOM performanceMode(BALANCED , HIGH_PERFORMANCE , POWER_SAVER , SYSTEM_SETTINGS , SUSTAINED_HIGH_PERFORMANCE ,",
+        "BURST , LOW_POWER_SAVER , HIGH_POWER_SAVER , LOW_BALANCED)",
+
+        "QCOM runtime(CPU_FLOAT32, GPU_FLOAT32_16_HYBRID, GPU_FLOAT16, DSP_FIXED8_TF, AIP_FIXED8_TF)",
+
+        "MTK performanceMode(kLowPower , kFastSingleAnswer , kSustainedSpeed)",
+        "Neuron runtime(NEURON_RUNTIME)",
+        "WinTFLite runtime(UNKNOWN)",
+        "WinTFLite performanceMode(UNKNOWN)",
+        "MTK runtime(FLOAT, NNAPI, NEURON_DELEGATE)",
+
+        "ImageWidth/ImageHeight(576, 768)",
+        "ROIMode(inner, outer)"
+    ],
+	"product": "NEXT-A",
+    "VENDOR": "MTK",
+	"MTK_VERSION":"5.0",
+    "BrandModels": "BrandA_oplus",
+    "param":
+    [
+        {
+            "product_name": "NEXT-A",
+            "SegMode": "NEURON_RUNTIME",
+            "DepthMode": "NEURON_RUNTIME",
+            "SegPerformanceMode": "NEURONRUNTIME_PREFER_POWER",
+            "DepthPerformanceMode": "NEURONRUNTIME_PREFER_POWER",
+            "SegResizeOnCpu":true,
+            "DepthResizeOnCpu":true,
+            "OutputMask_WH":"864,1152",
+            "SegModel_In_WHC":"432,576,3",
+            "SegModel_Out_WHC":"432,576,2",
+            "DepthModel_In_WHC":"432,576,3",
+            "DepthModel_Out_WHC":"432,576,1",
+            "BoostValue":100,
+            "segPersonScale":0.1875109076499939,
+            "segPersonZeroPoint":128,
+            "segHairScale":0.29242709279060364,
+            "segHairZeroPoint":128,
+            "depthScale": 0.00390625,
+            "depthZeroPoint":0,
+            "DepthEnable": true,
+            "SegEnable": true,
+            "MattingEnable": false,
+            "NeonPerformanceMode":0,
+            "BokehLutPerformanceMode":1,
+            "Spot_WeightTrigger": 247,
+            "Spot_ValTrigger": 250
+        }
+    ]
+}

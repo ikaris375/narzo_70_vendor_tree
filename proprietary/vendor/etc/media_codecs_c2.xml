@@ -226,8 +226,7 @@
             <Feature name="adaptive-playback"/>
             <Feature name="dynamic-color-aspects"/>
             <Limit name="concurrent-instances" max="32" />
-            <!-- Tengfei.Ma@MULTIMEDIA.MEDIASERVER.PLAYER.10785695, 2026/01/06, modify from 60 t- 30 for gsi test-->
-            <Limit name="performance-point-1920x1088" value="30" />
+            <Limit name="performance-point-1920x1088" value="60" />
             <Feature name="can-swap-width-height"/>
         </MediaCodec>
         <MediaCodec name="c2.mtk.vp9.decoder" type="video/x-vnd.on2.vp9" >

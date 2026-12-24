@@ -42,6 +42,7 @@ CPU_DVFS.ko
 oplus_bsp_task_sched.ko
 oplus_bsp_task_cpustats.ko
 oplus_bsp_schedinfo.ko
+oplus_bsp_sched_assist.ko
 cpufreq_bouncing.ko
 oplus_bsp_task_overload.ko
 mtk_picachu.ko
@@ -99,6 +100,7 @@ mtk_battery_oc_throttling.ko
 mtk_low_battery_throttling.ko
 mtk_dynamic_loading_throttling.ko
 mtk_md_power_throttling.ko
+mtk_bp_thl.ko
 mtk_cpu_power_throttling.ko
 mtk_peak_power_budget.ko
 mtk_pbm.ko
@@ -221,15 +223,11 @@ oplus_bsp_dfr_shutdown_detect.ko
 oplus_bsp_dfr_force_shutdown.ko
 oplus_bsp_dfr_ubt.ko
 oplus_bsp_dfr_fdleak_check.ko
-oplus_bsp_dfr_kp_freeze_detect.ko
 oplus_bsp_zram_opt.ko
 oplus_bsp_kswapd_opt.ko
 oplus_bsp_memleak_detect.ko
-oplus_bsp_zstdn_o.ko
-oplus_bsp_zstdn.ko
 oplus_bsp_hybridswap_zram.ko
 oplus_bsp_zsmalloc.ko
-oplus_bsp_file_read_record.ko
 oplus_bsp_sigkill_diagnosis.ko
 oplus_sys_stability_helper.ko
 horae_shell_temp.ko
@@ -246,15 +244,9 @@ aw37004.ko
 oplus_network_data_module.ko
 oplus_network_linkpower_module.ko
 oplus_network_dns_hook.ko
-oplus_network_dns_cache.ko
-oplus_network_vip_task.ko
 oplus_network_stats_calc.ko
 oplus_network_tuning.ko
-oplus_network_tcpdump_enhance.ko
 ccci_fsm_scp.ko
 sg.ko
 oplus_sync_fence.ko
 oplus_bsp_kshrink_slabd.ko
-oplus_bsp_smart_freq.ko
-oplus_bsp_freq_tune_policy.ko
-oplus_patch.ko

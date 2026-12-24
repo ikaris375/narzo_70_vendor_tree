@@ -299,8 +299,6 @@ on post-fs-data
     chmod 0664 /sys/module/mtk_fpsgo/parameters/cfp_down_time
     chown system system /sys/module/mtk_fpsgo/parameters/cfp_down_loading
     chmod 0664 /sys/module/mtk_fpsgo/parameters/cfp_down_loading
-    chown system system /sys/module/mtk_fpsgo/parameters/exp_fps_raw_enable
-    chmod 0664 /sys/module/mtk_fpsgo/parameters/exp_fps_raw_enable
     chown system system /proc/perfmgr/boost_ctrl/cpu_ctrl/cfp_enable
     chmod 0664 /proc/perfmgr/boost_ctrl/cpu_ctrl/cfp_enable
     chown system system /proc/perfmgr/boost_ctrl/cpu_ctrl/cfp_polling_ms
@@ -375,10 +373,6 @@ on post-fs-data
     chmod 0664 /sys/kernel/fpsgo/composer/dep_loading_thr_by_pid
     chown system system /sys/kernel/fpsgo/composer/cam_bypass_window_ms_by_pid
     chmod 0664 /sys/kernel/fpsgo/composer/cam_bypass_window_ms_by_pid
-    chown system system /sys/kernel/fpsgo/fstb/fstb_check_interpolate_enable
-    chmod 0664 /sys/kernel/fpsgo/fstb/fstb_check_interpolate_enable
-    chown system system /sys/module/mtk_game/parameters/engine_cooler_enable
-    chmod 0664 /sys/module/mtk_game/parameters/engine_cooler_enable
 
 # GED, GPU
     chown system system /sys/module/ged/parameters/gx_top_app_pid
@@ -919,10 +913,6 @@ on post-fs-data
     chmod 0660 /sys/kernel/fpsgo/fbt/ml_th
     chown system system /sys/kernel/fpsgo/fbt/tp_policy
     chmod 0660 /sys/kernel/fpsgo/fbt/tp_policy
-    chown system system /sys/kernel/fpsgo/fbt/tp_strict_middle
-    chmod 0660 /sys/kernel/fpsgo/fbt/tp_strict_middle
-    chown system system /sys/kernel/fpsgo/fbt/tp_strict_little
-    chmod 0660 /sys/kernel/fpsgo/fbt/tp_strict_little
     chown system system /sys/kernel/fpsgo/fbt/gh_prefer
     chmod 0660 /sys/kernel/fpsgo/fbt/gh_prefer
     chown system system /sys/kernel/fpsgo/fbt/vip_follow_gh
@@ -1125,25 +1115,3 @@ on property:vendor.sys.vm.killtimeout=*
 # cm thermal hint
     chown system system /sys/kernel/thermal/thermal_hint
     chmod 0664 /sys/kernel/thermal/thermal_hint
-
-# power throttle
-    chown system system /sys/bus/platform/devices/low-battery-throttling/low_battery_protect_ut
-    chmod 0664 /sys/bus/platform/devices/low-battery-throttling/low_battery_protect_ut
-    chown system system /sys/bus/platform/devices/low-battery-throttling/low_battery_protect_stop
-    chmod 0664 /sys/bus/platform/devices/low-battery-throttling/low_battery_protect_stop
-    chown system system /proc/mtk_batoc_throttling/battery_oc_protect_ut
-    chmod 0664 /proc/mtk_batoc_throttling/battery_oc_protect_ut
-    chown system system /proc/mtk_batoc_throttling/battery_oc_protect_stop
-    chmod 0664 /proc/mtk_batoc_throttling/battery_oc_protect_stop
-
-# cpu prefetch
-    chown system system /proc/mtk_lpm/cpuidle/cpu_pf_en
-    chmod 0664 /proc/mtk_lpm/cpuidle/cpu_pf_en
-
-# power mmdvfs boost
-    chown system system /sys/module/mtk_mmdvfs/parameters/force_step
-    chmod 0664 /sys/module/mtk_mmdvfs/parameters/force_step
-
-# cpu prefetch
-    chown system system /proc/mtk_lpm/cpuidle/cpu_pf_en
-    chmod 0664 /proc/mtk_lpm/cpuidle/cpu_pf_en

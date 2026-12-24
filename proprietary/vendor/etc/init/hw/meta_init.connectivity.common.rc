@@ -54,11 +54,6 @@ service uart_launcher /vendor/bin/uart_launcher -f 1 -p /dev/ttyS3
   user root
   group system
 
-# service for uart_launcher_ce
-service uart_launcher_ce /vendor/bin/uart_launcher_ce -c 3000000 -p /dev/ttyS3
-  user root
-  group system
-
 service wlan_assistant /vendor/bin/wlan_assistant
     class main
     user wifi
@@ -81,10 +76,6 @@ on property:vendor.connsys.driver.ready=yes && property:ro.vendor.bt.connac3=yes
   insmod /vendor/lib/modules/btmtk_uart_unify.ko
   start uart_launcher
 
-on property:vendor.connsys.driver.ready=yes && property:ro.vendor.bt.connac3=yes
-  insmod /vendor/lib/modules/btmtk_uart_unify_ce.ko
-  start uart_launcher_ce
-
 on property:ro.vendor.bt.connac3=no
   stop uart_launcher
 
@@ -93,6 +84,8 @@ on property:vendor.connsys.driver.ready=no
 
 # load wifi chrdev driver and wlan driver after wmt_loader finish
 on property:vendor.connsys.driver.ready=yes
+    insmod /vendor/lib/modules/wmt_chrdev_wifi.ko
+    insmod /vendor/lib/modules/wlan_drv_${ro.vendor.wlan.gen}.ko
     start wlan_assistant
 
 # load fmradio_drv

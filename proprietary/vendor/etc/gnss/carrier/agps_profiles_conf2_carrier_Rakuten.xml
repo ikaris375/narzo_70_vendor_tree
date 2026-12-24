@@ -27,8 +27,6 @@
   />
 
   <up_setting
-    msa_enable="false"
-    otdoa_enable_v2="false"
     imsi_enable="true"
     ca_enable="true"
     qop_delay="5"

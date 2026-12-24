@@ -491,12 +491,10 @@ on property:sys.usb.config=midi,adb && property:sys.usb.configfs=1
 on property:sys.usb.config=accessory && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x18d1
     write /config/usb_gadget/g1/idProduct 0x2d00
-    write /sys/class/udc/${vendor.usb.controller}/device/u3_lpm 0
 
 on property:sys.usb.config=accessory,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x18d1
     write /config/usb_gadget/g1/idProduct 0x2d01
-    write /sys/class/udc/${vendor.usb.controller}/device/u3_lpm 0
 
 ### main function : audio_source ###
 on property:sys.usb.config=audio_source && property:sys.usb.configfs=1
@@ -511,12 +509,10 @@ on property:sys.usb.config=audio_source,adb && property:sys.usb.configfs=1
 on property:sys.usb.config=accessory,audio_source && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x18d1
     write /config/usb_gadget/g1/idProduct 0x2d04
-    write /sys/class/udc/${vendor.usb.controller}/device/u3_lpm 0
 
 on property:sys.usb.config=accessory,audio_source,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x18d1
     write /config/usb_gadget/g1/idProduct 0x2d05
-    write /sys/class/udc/${vendor.usb.controller}/device/u3_lpm 0
 
 on property:sys.usb.config=via_bypass && property:vendor.usb.acm_cnt=0 && \
 property:sys.usb.configfs=1
@@ -978,9 +974,9 @@ on property:sys.usb.config=charging_no
     setprop vendor.usb.charging no
 
 on property:vendor.usb.charging=yes
-    write /sys/class/udc/${vendor.usb.controller}/device/mode 0
+    write /sys/class/udc/${vendor.usb.controller}/device/cmode 0
 on property:vendor.usb.charging=no
-    write /sys/class/udc/${vendor.usb.controller}/device/mode 1
+    write /sys/class/udc/${vendor.usb.controller}/device/cmode 1
 
 on property:vendor.usb.device.wakeup=*
 	write ${vendor.usb.device.wakeup} "enabled"

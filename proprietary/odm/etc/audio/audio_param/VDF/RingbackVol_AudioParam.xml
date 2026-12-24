@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AudioParam version="1.0">
+  <ParamTree>
+    <Param path="RCV" param_id="0"/>
+    <Param path="HS" param_id="4"/>
+    <Param path="HP" param_id="5"/>
+    <Param path="SPK" param_id="2"/>
+    <Param path="HS5POLE" param_id="1"/>
+    <Param path="USB" param_id="6"/>
+    <Param path="HEARING_AID" param_id="3"/>
+  </ParamTree>
+  <ParamUnitPool>
+    <ParamUnit param_id="0">
+      <Param name="ringback_gain" value="38,33,28,24,20,16,12,8,4"/>
+    </ParamUnit>
+    <ParamUnit param_id="1">
+      <Param name="ringback_gain" value="52,46,40,34,28,22,16,10,4"/>
+    </ParamUnit>
+    <ParamUnit param_id="2">
+      <Param name="ringback_gain" value="32,28,24,20,16,12,8,4,0"/>
+    </ParamUnit>
+    <ParamUnit param_id="3">
+      <Param name="ringback_gain" value="40,35,30,25,20,15,10,5,0"/>
+    </ParamUnit>
+    <ParamUnit param_id="4">
+      <Param name="ringback_gain" value="40,34,28,22,16,10,4,10,4"/>
+    </ParamUnit>
+    <ParamUnit param_id="5">
+      <Param name="ringback_gain" value="40,34,28,24,20,16,12,8,4"/>
+    </ParamUnit>
+    <ParamUnit param_id="6">
+      <Param name="ringback_gain" value="36,32,28,24,20,16,12,8,4"/>
+    </ParamUnit>
+  </ParamUnitPool>
+</AudioParam>

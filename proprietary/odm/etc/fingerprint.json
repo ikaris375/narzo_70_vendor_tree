@@ -1,0 +1,71 @@
+[
+    {
+        "project":"23707",
+        "name":"default",
+        "product":"RMX3869",
+        "device":"RE5C86L1",
+        "model":"RMX3869",
+        "first_api_level" :"34",
+        "manufacturer": "realme",
+        "brand": "realme",
+        "release": "15",
+        "codename": "15",
+        "rsa_level": "R4T2",
+        "base_oses": [
+            {
+              "15": ""
+            }
+        ],
+        "emer_base_oses": [
+            {
+              "15": ""
+            }
+        ]
+    },
+    {
+        "project":"23707",
+        "name":"in",
+        "product":"RMX3869IN",
+        "device":"RE5C86L1",
+        "model":"RMX3869",
+        "first_api_level" :"34",
+        "manufacturer": "realme",
+        "brand": "realme",
+        "release": "15",
+        "codename": "15",
+        "rsa_level": "R4T2",
+        "base_oses": [
+            {
+              "15": ""
+            }
+        ],
+        "emer_base_oses": [
+            {
+              "15": ""
+            }
+        ]
+    },
+    {
+        "project":"23707",
+        "name":"ru",
+        "product":"RMX3869RU",
+        "device":"RE5C86L1",
+        "model":"RMX3869",
+        "first_api_level" :"34",
+        "manufacturer": "realme",
+        "brand": "realme",
+        "release": "15",
+        "codename": "15",
+        "rsa_level": "R4T2",
+        "base_oses": [
+            {
+              "15": ""
+            }
+        ],
+        "emer_base_oses": [
+            {
+              "15": ""
+            }
+        ]
+    }
+]
